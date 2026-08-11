@@ -1,0 +1,3500 @@
+---
+kind: 歌仔冊
+
+metadata:
+  title: "周成過台灣歌"
+  publisher: "竹林書局"
+
+lyrics:
+  1:
+    unkha: ian
+    1:
+      POJ: "Koa-á sī gún chhin-chhiú pian"
+      original: "歌仔是阮親手編"
+      modify01: "歌仔是阮親手編"
+    2:
+      POJ: "chuan khǹg hiaⁿ-tī kah siàu-liân"
+      original: "專勸兄弟甲少年"
+      modify01: "專勸兄弟佮少年"
+    3:
+      POJ: "chi̍t pah gōa nî ê kó͘-tián"
+      original: "一百外年兮古典"
+      modify01: "一百外年的古典"
+    4:
+      POJ: "chiah pian Chiu Sêng sì-kù-liân"
+      original: "即編周成四句連"
+      modify01: "才編周成四句連"
+  2:
+    unkha: iau
+    1:
+      POJ: "Chiu Sêng chāi chhù chin iú-hàu"
+      original: "周成在厝真有孝"
+      modify01: "周成在厝真有孝"
+    2:
+      POJ: "beh piat chhi pē ba̍k-sái lâu"
+      original: "卜別妻爸目屎流"
+      modify01: "欲別妻爸目屎流"
+    3:
+      POJ: "Tâi-oân chho͘ chho͘ chiah lâi kàu"
+      original: "台灣初次即來到"
+      modify01: "台灣初次才來到"
+    4:
+      POJ: "i tuì Tâm-chhui khí tiāⁿ thâu"
+      original: "伊對淡水起錠頭"
+      modify01: "伊對淡水起錠頭"
+  3:
+    unkha: i
+    1:
+      POJ: "Chiu Sêng m̄ jîn kah m̄ gī"
+      original: "周成不仁佮不義"
+      modify01: "周成不仁佮不義"
+    2:
+      POJ: "chhōa tio̍h Ge̍h-lí lâng chî-pi"
+      original: "娶着月裡人慈悲"
+      modify01: "娶着月裡人慈悲"
+    3:
+      POJ: "thè kun chhù-pinn kā chioh-chîⁿ"
+      original: "替君厝邊共借錢"
+      modify01: "替君厝邊共借錢"
+    4:
+      POJ: "kàu Tâi hó khóan bô siūⁿ i"
+      original: "到台好欵無想伊"
+      modify01: "到台好欵無想伊"
+  4:
+    unkha: ing
+    1:
+      POJ: "pē sí khòe Tâi beh thàm-thiaⁿ"
+      original: "爸死過台卜探听"
+      modify01: "爸死過台欲探聽"
+    2:
+      POJ: "bāng kun hó lé lâi hoan-gîng"
+      original: "望君好禮來歡迎"
+      modify01: "望君好禮來歡迎"
+    3:
+      POJ: "chhiú phō lī hōe seⁿ chhin kiáⁿ"
+      original: "手抱二歲生親子"
+      modify01: "手抱二歲生親囝"
+    4:
+      POJ: "chhōe bô Chiu Sêng kah chhin-tsiâⁿ"
+      original: "尋無周成甲親成"
+      modify01: "尋無周成佮親成"
+  5:
+    unkha: an
+    1:
+      POJ: "hoān kóng Choâⁿ-chiu An-khe koān"
+      original: "換廣泉州安溪縣"
+      modify01: "換講泉州安溪縣"
+    2:
+      POJ: "tòa tī saⁿ to liông hô chhun"
+      original: "帶治三都龍河村"
+      modify01: "帶佇三都龍河村"
+    3:
+      POJ: "Chiu Un tī teh kàu bú-kóan"
+      original: "周溫治塊教武舘"
+      modify01: "周溫佇咧教武舘"
+    4:
+      POJ: "in kiáⁿ siūⁿ beh khòe Tâi-oân"
+      original: "因子想卜過台灣"
+      modify01: "因囝想欲過台灣"
+  6:
+    unkha: i
+    1:
+      POJ: "sèⁿ Chiu in tòa kui hiang lí"
+      original: "姓周因帶歸鄕里"
+      modify01: "姓周因帶規鄕里"
+    2:
+      POJ: "tan seⁿ Sêng á chi̍t kiáⁿ jî"
+      original: "單生成仔一子兒"
+      modify01: "單生成仔一囝兒"
+    3:
+      POJ: "Ge̍h-lí sim-pô͘ sió hàn sì"
+      original: "月裡心匏小漢飼"
+      modify01: "月裡心匏小漢飼"
+    4:
+      POJ: "An-khe thang lâng to bat i"
+      original: "安溪通人都識伊"
+      modify01: "安溪通人都識伊"
+  7:
+    unkha: o
+    1:
+      POJ: "Chiu Sêng sim-koaⁿ chok hân-nó͘"
+      original: "周成心肝足煩惱"
+      modify01: "周成心肝足煩惱"
+    2:
+      POJ: "ka lāi sàn-chhiat beh jû hô"
+      original: "家內散赤卜如何"
+      modify01: "家內散赤欲如何"
+    3:
+      POJ: "lâng kóng Tâi-oân kong kíng hó"
+      original: "人廣台灣公景好"
+      modify01: "人講台灣公景好"
+    4:
+      POJ: "beh khì chûn-cho chîⁿ iū bô"
+      original: "卜去船租錢又無"
+      modify01: "欲去船租錢又無"
+  8:
+    unkha: i
+    1:
+      POJ: "pē-chú tuì chē teh sio-gī"
+      original: "父子對坐塊相議"
+      modify01: "父囝對坐咧相議"
+    2:
+      POJ: "lâng kóng Tâi-oân hó sî-ki"
+      original: "人廣台灣好時機"
+      modify01: "人講台灣好時機"
+    3:
+      POJ: "hūn lán ka pîn toān chhoàn thih"
+      original: "恨咱家貧斷寸鐵"
+      modify01: "恨咱家貧斷寸鐵"
+    4:
+      POJ: "hiân-chhie ū-sin beh kàu sî"
+      original: "賢妻有身卜到時"
+      modify01: "賢妻有身欲到時"
+  9:
+    unkha: eng
+    1:
+      POJ: "góa chhi ū-sin tit beh seⁿ"
+      original: "我妻有身得卜生"
+      modify01: "我妻有身得欲生"
+    2:
+      POJ: "ài beh chhut gōa chông bô chîⁿ"
+      original: "愛卜出外藏無錢"
+      modify01: "愛欲出外藏無錢"
+    3:
+      POJ: "siūⁿ tio̍h keh sim hâu chi̍u tēⁿ"
+      original: "想着格心喉就鄭"
+      modify01: "想着格心喉就鄭"
+    4:
+      POJ: "tó chāi bîn-chhông siūⁿ kui-mî"
+      original: "倒在眠床想歸冥"
+      modify01: "倒在眠床想規冥"
+  10:
+    unkha: eng
+    1:
+      POJ: "kiáⁿ lí ài beh khì bóa-síng"
+      original: "子汝愛卜去尾省"
+      modify01: "囝汝愛欲去尾省"
+    2:
+      POJ: "lín bó͘ kā chioh-chîⁿ saⁿ chhiang"
+      original: "恁某共借錢三千"
+      modify01: "恁某共借錢三千"
+    3:
+      POJ: "chhut gōa chîⁿ tio̍h chah teh iōng"
+      original: "出外錢着札塊用"
+      modify01: "出外錢着扎咧用"
+    4:
+      POJ: "ū thàn tōa sing kiâ lâi hân"
+      original: "有趁大先寄來還"
+      modify01: "有趁大先寄來還"
+  11:
+    unkha: i
+    1:
+      POJ: "Chiu Sêng kā in lāu-pē chhiap"
+      original: "周成共因老爸接"
+      modify01: "周成共因老爸接"
+    2:
+      POJ: "hó tit Ge̍h-lí hiân-chhie jî"
+      original: "好得月裡賢妻兒"
+      modify01: "好得月裡賢妻兒"
+    3:
+      POJ: "chit châng chò lí bián kòa ì"
+      original: "這層做汝免掛意"
+      modify01: "這層做汝免掛意"
+    4:
+      POJ: "góa ē sing kiâ lâi hân i"
+      original: "我下先寄來還伊"
+      modify01: "我下先寄來還伊"
+  12:
+    unkha: o
+    1:
+      POJ: "chhōa tio̍h chit khóan hó lāi-chō͘"
+      original: "娶着這欵好內助"
+      modify01: "娶着這欵好內助"
+    2:
+      POJ: "chioh-chîⁿ hō͘ góa chò chûn-cho"
+      original: "借錢乎我做船租"
+      modify01: "借錢予我做船租"
+    3:
+      POJ: "góa nā ê tit thang chìn-pō͘"
+      original: "我那兮得通進步"
+      modify01: "我那的得通進步"
+    4:
+      POJ: "chuan sī hiân-chhie lí kong-lô"
+      original: "專是賢妻汝功勞"
+      modify01: "專是賢妻汝功勞"
+  13:
+    unkha: eng
+    1:
+      POJ: "ang-bó͘ lī lâng chāi hâng-kông"
+      original: "尫某二人在房宮"
+      modify01: "尫某二人在房宮"
+    2:
+      POJ: "Ge̍h-lí chiong ōe khǹg Chiu Sêng"
+      original: "月裡將話勸周成"
+      modify01: "月裡將話勸周成"
+    3:
+      POJ: "ū thàn beh iōng khah khiêm-síng"
+      original: "有趁卜用恰儉省"
+      modify01: "有趁欲用較儉省"
+    4:
+      POJ: "kā chioh sing kiâ tńg lâi hân"
+      original: "共借先寄返來還"
+      modify01: "共借先寄返來還"
+  14:
+    unkha: ai
+    1:
+      POJ: "chit châng chò lí bián kau tòa"
+      original: "這層做汝免交帶"
+      modify01: "這層做汝免交待"
+    2:
+      POJ: "ū thàn góa ê sing kiâ lâi"
+      original: "有趁我兮先寄來"
+      modify01: "有趁我的先寄來"
+    3:
+      POJ: "pē-bó pàng hō͘ lí hāng-tāi"
+      original: "父母放乎汝奉待"
+      modify01: "父母放予汝予待"
+    4:
+      POJ: "tio̍h khah iú-hàu chiah eng kāi"
+      original: "着恰有孝即英皆"
+      modify01: "着較有孝才應該"
+  15:
+    unkha: io
+    1:
+      POJ: "tiong-hu sin-thé tio̍h pó-sio̍h"
+      original: "丈夫身體着保惜"
+      modify01: "丈夫身體着保惜"
+    2:
+      POJ: "lín bó͘ chāi chhù khòaⁿ bē tio̍h"
+      original: "恁某在厝看袂着"
+      modify01: "恁某在厝看袂著"
+    3:
+      POJ: "m̄ Sêng kôan jia̍t bô kún-chhiò"
+      original: "不成寒熱無滾笑"
+      modify01: "不成寒熱無滾笑"
+    4:
+      POJ: "chá àm lán tio̍h chheng khah sio"
+      original: "早暗咱着穿恰燒"
+      modify01: "早暗咱着穿較燒"
+  16:
+    unkha: an
+    1:
+      POJ: "Ge̍h-lí saⁿ-khò͘ nā teh khóan"
+      original: "月裡衫褲那塊欵"
+      modify01: "月裡衫褲那咧欵"
+    2:
+      POJ: "beh hō͘ in ang khòe Tâi-oân"
+      original: "卜乎因尫過台灣"
+      modify01: "欲予因尫過台灣"
+    3:
+      POJ: "siūⁿ tio̍h sim-koaⁿ Sêng sàn-lān"
+      original: "想着心肝成散亂"
+      modify01: "想着心肝成散亂"
+    4:
+      POJ: "tan sin chhut mn̄g m̄ an-choân"
+      original: "單身出門不安全"
+      modify01: "單身出門不安全"
+  17:
+    unkha: iu
+    1:
+      POJ: "Tâi-oân khah chá chhiⁿ huan siū"
+      original: "台灣恰早青蕃壽"
+      modify01: "台灣較早青蕃壽"
+    2:
+      POJ: "m̄ pí chāi tī lán Choâⁿ-chiu"
+      original: "不比在治咱泉州"
+      modify01: "不比在佇咱泉州"
+    3:
+      POJ: "só͘ huì lí tio̍h iōng khah iù"
+      original: "所費汝着用恰幼"
+      modify01: "所費汝着用較幼"
+    4:
+      POJ: "saⁿ-khò͘ pau hó hō͘ kun siu"
+      original: "衫褲包好乎君收"
+      modify01: "衫褲包好予君收"
+  18:
+    unkha: o
+    1:
+      POJ: "soah bé chi̍t pau ho̍k-liông-ko"
+      original: "煞買一包伏龍糕"
+      modify01: "煞買一包伏龍糕"
+    2:
+      POJ: "hiân-chhie chin chièng gâu hoat lo̍h"
+      original: "賢妻眞正肴伐落"
+      modify01: "賢妻眞正𠢕發落"
+    3:
+      POJ: "ji̍p khì bài piat in pē-bó"
+      original: "入去拜別因父母"
+      modify01: "入去拜別因父母"
+    4:
+      POJ: "iân chhiān kiaⁿ chûn tap bē tio̍h"
+      original: "延踐驚船搭袂着"
+      modify01: "延踐驚船搭袂著"
+  19:
+    unkha: i
+    1:
+      POJ: "Chiu Un khǹg kiáⁿ tio̍h siú-kī"
+      original: "周溫勸子着守己"
+      modify01: "周溫勸囝着守己"
+    2:
+      POJ: "chhut gōa lán tio̍h khòaⁿ sî-kî"
+      original: "出外咱着看時期"
+      modify01: "出外咱着看時期"
+    3:
+      POJ: "lí ài Tâi-oân chò seng-lí"
+      original: "汝愛台灣做生理"
+      modify01: "汝愛台灣做生理"
+    4:
+      POJ: "chôan bāng sîn-bîng sio hô͘-chhî"
+      original: "全望神明相扶持"
+      modify01: "全望神明相扶持"
+  20:
+    unkha: u
+    1:
+      POJ: "Chiu Sêng piat chhi kah pē bó"
+      original: "周成別妻甲爸母"
+      modify01: "周成別妻佮爸母"
+    2:
+      POJ: "Ge̍h-lí tēng-nî in tiong-hu"
+      original: "月裡叮嚀因丈夫"
+      modify01: "月裡叮嚀因丈夫"
+    3:
+      POJ: "m̄ bián kòa liām lán ê chhù"
+      original: "不免掛念咱兮厝"
+      modify01: "不免掛念咱的厝"
+    4:
+      POJ: "kit lâng chū ū thiⁿ siāng hô͘"
+      original: "吉人自有天上扶"
+      modify01: "吉人自有天上扶"
+  21:
+    unkha: iu
+    1:
+      POJ: "Chiu Sêng kái khǹg in khiān-chhiú"
+      original: "周成改勸因牽手"
+      modify01: "周成改勸因牽手"
+    2:
+      POJ: "kiat chò ang-bó͘ sī oan-chhiû"
+      original: "結做尫某是冤仇"
+      modify01: "結做尫某是冤仇"
+    3:
+      POJ: "lí chhiá jín-nāi khah khut siú"
+      original: "汝且忍耐恰屈守"
+      modify01: "汝且忍耐較屈守"
+    4:
+      POJ: "ū thàn góa ê tńg Choâⁿ-chiu"
+      original: "有趁我兮返泉州"
+      modify01: "有趁我的返泉州"
+  22:
+    unkha: in
+    1:
+      POJ: "chhiang gôn bān gí kóng bē chīn"
+      original: "千言萬語廣袂尽"
+      modify01: "千言萬語講袂尽"
+    2:
+      POJ: "ang-bó͘ lî-piat beh khí sin"
+      original: "尫某離別卜起身"
+      modify01: "尫某離別欲起身"
+    3:
+      POJ: "ka tiong uí thok hiân-chhie lín"
+      original: "家中委託賢妻恁"
+      modify01: "家中委託賢妻恁"
+    4:
+      POJ: "tio̍h khah iú-hàu lán siang chhin"
+      original: "着恰有孝咱双親"
+      modify01: "着較有孝咱雙親"
+  23:
+    unkha: o
+    1:
+      POJ: "khǹg kun lō͘-siang bián hân-nó͘"
+      original: "勸君路上免煩惱"
+      modify01: "勸君路上免煩惱"
+    2:
+      POJ: "hiān chāi sió-kiáⁿ tio̍h iā bô"
+      original: "現在小子着亦無"
+      modify01: "現在小囝着亦無"
+    3:
+      POJ: "tńg lâi chi̍u ū kiáⁿ thang phō"
+      original: "返來就有子通抱"
+      modify01: "返來就有囝通抱"
+    4:
+      POJ: "ka lāi chhiap sin ê hoat lo̍h"
+      original: "家內妾身兮伐落"
+      modify01: "家內妾身的發落"
+  24:
+    unkha: i
+    1:
+      POJ: "kau tòa hiân-chhie tio̍h ê kì"
+      original: "交帶賢妻着兮記"
+      modify01: "交待賢妻着的記"
+    2:
+      POJ: "lí iā ū-sin tit beh seⁿ"
+      original: "汝也有身得卜生"
+      modify01: "汝也有身得欲生"
+    3:
+      POJ: "tuì thâu ōe thiaⁿ ē ji̍p hī"
+      original: "對頭話听下入耳"
+      modify01: "對頭話聽下入耳"
+    4:
+      POJ: "chhut gōa hó pháiⁿ chū chāi thiⁿ"
+      original: "出外好呆由在天"
+      modify01: "出外好歹由在天"
+  25:
+    unkha: u
+    1:
+      POJ: "khòaⁿ kun khì kah beh ji̍p bū"
+      original: "看君去甲卜入霧"
+      modify01: "看君去甲欲入霧"
+    2:
+      POJ: "hô sî chài koh kiàn tiong-hu"
+      original: "何時再閣見丈夫"
+      modify01: "何時再閣見丈夫"
+    3:
+      POJ: "Ge̍h-lí chò lâng chin khó-chhú"
+      original: "月裡做人眞可取"
+      modify01: "月裡做人眞可取"
+    4:
+      POJ: "chit khóan nó͘ lâng sè-kan bô"
+      original: "只欵女人世間無"
+      modify01: "只欵女人世間無"
+  26:
+    unkha: ang
+    1:
+      POJ: "chûn kim pha tio̍h Tâm-chhui káng"
+      original: "船今拋著淡水港"
+      modify01: "船今拋著淡水港"
+    2:
+      POJ: "khòaⁿ tio̍h hái tsuí peh-bâng-bâng"
+      original: "看着海水白茫茫"
+      modify01: "看着海水白茫茫"
+    3:
+      POJ: "khí tsuí Tâi-oân m̄ chai chang"
+      original: "起水台灣不知棕"
+      modify01: "起水台灣不知棕"
+    4:
+      POJ: "chho͘ kàu m̄ bat pòaⁿ ê lâng"
+      original: "初到不識半个人"
+      modify01: "初到不識半个人"
+  27:
+    unkha: ak
+    1:
+      POJ: "chho͘ lâi kàu Tâi lâng m̄ bat"
+      original: "初來到台人不識"
+      modify01: "初來到台人不識"
+    2:
+      POJ: "Tâi-oân ê chîⁿ iam kha ba̍k"
+      original: "台灣个錢淹脚目"
+      modify01: "台灣个錢淹腳目"
+    3:
+      POJ: "gū tio̍h chhin-tâng Chiu A-la̍k"
+      original: "遇着親同周阿六"
+      modify01: "遇着親同周阿六"
+    4:
+      POJ: "kā góa chhuā khì tòa Tâi-pak"
+      original: "共我𤆬去帶台北"
+      modify01: "共我𤆬去帶台北"
+  28:
+    unkha: o
+    1:
+      POJ: "sòe-chhù Tâi-pak sī chin hó"
+      original: "稅厝台北是眞好"
+      modify01: "稅厝台北是眞好"
+    2:
+      POJ: "sió khoah seng-lí kah i gâ"
+      original: "小濶生理甲伊鵞"
+      modify01: "小濶生理甲伊跤"
+    3:
+      POJ: "la̍k ko thè góa khah hân-nó͘"
+      original: "六哥替我恰煩惱"
+      modify01: "六哥替我較煩惱"
+    4:
+      POJ: "nā bô chhin-tâng sòe-chhù bô"
+      original: "那無親同稅厝無"
+      modify01: "那無親同稅厝無"
+  29:
+    unkha: e
+    1:
+      POJ: "chhut gōa lán tio̍h khah piàn sè"
+      original: "出外咱着恰拼世"
+      modify01: "出外咱着較拼世"
+    2:
+      POJ: "bô chò sū gia̍p lâng khòaⁿ soe"
+      original: "無做事業人看衰"
+      modify01: "無做事業人看衰"
+    3:
+      POJ: "chi̍u teh kah lâng bē chha̍p sòe"
+      original: "就塊甲人賣雜稅"
+      modify01: "就咧甲人賣雜細"
+    4:
+      POJ: "chho͘ chò tō͘ chia̍h saⁿ tang chok"
+      original: "初做度食三噹粥"
+      modify01: "初做度食三冬粥"
+  30:
+    unkha: o
+    1:
+      POJ: "chha̍p sòe chò liáu khah chìn-pō͘"
+      original: "雜稅做了恰進步"
+      modify01: "雜細做了較進步"
+    2:
+      POJ: "ū chîⁿ lâng tio̍h ê hiáu so"
+      original: "有錢人着兮曉蘇"
+      modify01: "有錢人着的曉蘇"
+    3:
+      POJ: "sio chiau chi̍u khì khai-cha-bó͘"
+      original: "相招就去開查某"
+      modify01: "相招就去開查某"
+    4:
+      POJ: "chi̍t àm khai tio̍h kúi cha̍p goân"
+      original: "一暗開着幾十元"
+      modify01: "一暗開着幾十元"
+  31:
+    unkha: i
+    1:
+      POJ: "sió khoah seng-lí bô ài piàn"
+      original: "小濶生理無愛變"
+      modify01: "小濶生理無愛變"
+    2:
+      POJ: "chhut khì chhit-thô kah lâng keⁿ"
+      original: "出去𨑨迌甲人庚"
+      modify01: "出去𨑨迌佮人庚"
+    3:
+      POJ: "teh tio̍h chhi á Koeh-á-mī"
+      original: "塊着市仔郭仔麵"
+      modify01: "咧着市仔郭仔麵"
+    4:
+      POJ: "pàng tāng bô sim siūⁿ thàn chîⁿ"
+      original: "放蕩無心想趁錢"
+      modify01: "放蕩無心想趁錢"
+  32:
+    unkha: au
+    1:
+      POJ: "siú tī hoa kông kui àm-thâu"
+      original: "守治花宮歸暗頭"
+      modify01: "守佇花宮規暗頭"
+    2:
+      POJ: "kiâⁿ kah tng mî ta̍k ji̍t chhao"
+      original: "行甲當冥逐日抄"
+      modify01: "行甲當冥逐日抄"
+    3:
+      POJ: "ū chîⁿ hoa kông àm àm kàu"
+      original: "有錢花宮暗暗到"
+      modify01: "有錢花宮暗暗到"
+    4:
+      POJ: "bô chîⁿ tit chōe laū chhang thâu"
+      original: "無錢得罪老葱頭"
+      modify01: "無錢得罪老蔥頭"
+  33:
+    unkha: eng
+    1:
+      POJ: "laū chhang lâng kiò kui hâng-kông"
+      original: "老葱人叫歸房宮"
+      modify01: "老蔥人叫規房宮"
+    2:
+      POJ: "bô chò sū gia̍p îng îng îng"
+      original: "無做事業榮榮榮"
+      modify01: "無做事業榮榮榮"
+    3:
+      POJ: "kóng tio̍h sio-phah tōa ka hāng"
+      original: "廣着相打大家倖"
+      modify01: "講着相打大家倖"
+    4:
+      POJ: "kui tīn teng beh phah Chiu Sêng"
+      original: "歸陣等卜打周成"
+      modify01: "規陣等欲打周成"
+  34:
+    unkha: ai
+    1:
+      POJ: "chièng lâng khòaⁿ tio̍h Chiu Sêng lâi"
+      original: "正人看着周成來"
+      modify01: "正人看着周成來"
+    2:
+      POJ: "kui tīn teh kóng pháiⁿ tang-se"
+      original: "歸陣塊廣呆東西"
+      modify01: "規陣咧講歹東西"
+    3:
+      POJ: "chit teh sǹg sī hoa-lió-kài"
+      original: "這塊算是花柳界"
+      modify01: "這咧算是花柳界"
+    4:
+      POJ: "ū chîⁿ ū gîn chièng lâng khai"
+      original: "有錢有銀正人開"
+      modify01: "有錢有銀正人開"
+  35:
+    unkha: i
+    1:
+      POJ: "liông chá kā góa siám khah penn"
+      original: "量早共我閃恰邊"
+      modify01: "量早共我閃較邊"
+    2:
+      POJ: "m̄ thang kah lâng tiàm teh tîⁿ"
+      original: "不通甲人店塊纒"
+      modify01: "不通佮人店咧纒"
+    3:
+      POJ: "Chiu Sêng thiaⁿ tio̍h bīn chi̍u piàn"
+      original: "周成听着面就變"
+      modify01: "周成聽着面就變"
+    4:
+      POJ: "mā in tōa ka nā chheng-seⁿ"
+      original: "罵因大家那精生"
+      modify01: "罵因大家那精生"
+  36:
+    unkha: eng
+    1:
+      POJ: "thiaⁿ lí èng ōe chiah ho̍k-hêng"
+      original: "听汝應話即鵠形"
+      modify01: "聽汝應話才鵠形"
+    2:
+      POJ: "chhut chhiú kā i thoa teh cheng"
+      original: "出手共伊拖塊爭"
+      modify01: "出手共伊拖咧爭"
+    3:
+      POJ: "khòaⁿ lí ū kah gōa pún teng"
+      original: "看汝有甲外本等"
+      modify01: "看汝有甲外本等"
+    4:
+      POJ: "kha cheng kûn-thâu phah bô thîng"
+      original: "脚爭拳頭打無停"
+      modify01: "腳爭拳頭打無停"
+  37:
+    unkha: iu
+    1:
+      POJ: "chi̍t lâng chi̍t ē bô liông chhiú"
+      original: "一人一下無量手"
+      modify01: "一人一下無量手"
+    2:
+      POJ: "kán nā chhin chhiūⁿ tah phê-kiû"
+      original: "簡那親像撻皮球"
+      modify01: "簡直親像撻皮球"
+    3:
+      POJ: "Chiu Sêng chhut siaⁿ chi̍u hoah-kiù"
+      original: "周成出聲就吪救"
+      modify01: "周成出聲就吪救"
+    4:
+      POJ: "Tâi-oân lô͘-moâ chièng hó͘ chhiu"
+      original: "台灣鱸鰻正虎秋"
+      modify01: "台灣鱸鰻正虎秋"
+  38:
+    unkha: ai
+    1:
+      POJ: "kim ji̍t uī tio̍h cha bó͘ hāi"
+      original: "今日為着查某害"
+      modify01: "今日為着查某害"
+    2:
+      POJ: "sī góa chū kī chò tit lâi"
+      original: "是我自己做得來"
+      modify01: "是我自己做得來"
+    3:
+      POJ: "siūⁿ kah keh sim beh thiàu-hái"
+      original: "想甲格心卜跳海"
+      modify01: "想甲格心欲跳海"
+    4:
+      POJ: "beh sī ū to kāi tī thâi"
+      original: "卜是有刀皆治刣"
+      modify01: "欲是有刀皆佇刣"
+  39:
+    unkha: ui
+    1:
+      POJ: "koat sim chū chīn kóng m̄ uì"
+      original: "決心自尽廣不尉"
+      modify01: "決心自尽講不尉"
+    2:
+      POJ: "ū lâng kā góa lâi sio suî"
+      original: "有人共我來相隨"
+      modify01: "有人共我來相隨"
+    3:
+      POJ: "góa sī tit beh lâi thiàu tsuí"
+      original: "我是得卜來跳水"
+      modify01: "我是得欲來跳水"
+    4:
+      POJ: "bīn chêng m̄ thang kā góa uî"
+      original: "面前不通共我圍"
+      modify01: "面前不通共我圍"
+  40:
+    unkha: ang
+    1:
+      POJ: "lí sī uī tio̍h tó chi̍t hāng"
+      original: "汝是為着倒一項"
+      modify01: "汝是為着倒一項"
+    2:
+      POJ: "kán ē siūⁿ beh lâi tâu-kang"
+      original: "簡下想卜來投江"
+      modify01: "簡下想欲來投江"
+    3:
+      POJ: "chiah kôan lo̍h tsuí sī chin tòng"
+      original: "即寒落水是眞凍"
+      modify01: "才寒落水是眞凍"
+    4:
+      POJ: "kái khǹg pîng iú sí m̄ thang"
+      original: "解勸朋友死不通"
+      modify01: "解勸朋友死不通"
+  41:
+    unkha: iau
+    1:
+      POJ: "hó sim lí tio̍h hō͘ góa thiàu"
+      original: "好心汝着乎我跳"
+      modify01: "好心汝着予我跳"
+    2:
+      POJ: "bô sí chit sū nān tit siau"
+      original: "無死這事難得消"
+      modify01: "無死這事難得消"
+    3:
+      POJ: "in uī chū-pún hāng koái liáu"
+      original: "因為資本奉拐了"
+      modify01: "因為資本予拐了"
+    4:
+      POJ: "liáu chîⁿ soah hō͘ cha bó͘ hiau"
+      original: "了錢煞乎查某僥"
+      modify01: "了錢煞予查某僥"
+  42:
+    unkha: in
+    1:
+      POJ: "góa iā sī beh lâi chū chīn"
+      original: "我也是卜來自尽"
+      modify01: "我也是欲來自尽"
+    2:
+      POJ: "in uī chū-pún khai bô chin"
+      original: "因為資本開無珍"
+      modify01: "因為資本開無珍"
+    3:
+      POJ: "liáu chîⁿ iā khah bô iàu kín"
+      original: "了錢野恰無要緊"
+      modify01: "了錢野較無要緊"
+    4:
+      POJ: "soah hō͘ cha bó͘ khòaⁿ lán khing"
+      original: "煞乎查某看咱輕"
+      modify01: "煞予查某看咱輕"
+  43:
+    unkha: i
+    1:
+      POJ: "nā kah an nî m̄ thang sí"
+      original: "那甲安年不通死"
+      modify01: "那甲安年不通死"
+    2:
+      POJ: "lí góa bô chha kah chi̍t si"
+      original: "汝我無差甲一糸"
+      modify01: "汝我無差甲一絲"
+    3:
+      POJ: "lán lâi kiat-pài chò hiaⁿ-tī"
+      original: "咱來結拜做兄弟"
+      modify01: "咱來結拜做兄弟"
+    4:
+      POJ: "chai kò͘ pit kái iā bē chî"
+      original: "知故必改亦袂遲"
+      modify01: "知故必改亦袂遲"
+  44:
+    unkha: ang
+    1:
+      POJ: "lí góa ì sù sǹg chin tn̂g"
+      original: "汝我意賜算眞長"
+      modify01: "汝我意思算眞長"
+    2:
+      POJ: "ū miā bián kiaⁿ bô eng hng"
+      original: "有命免驚無英方"
+      modify01: "有命免驚無英方"
+    3:
+      POJ: "beh sǹg lō͘ thâu sī chin hn̄g"
+      original: "卜算路頭是眞遠"
+      modify01: "欲算路頭是眞遠"
+    4:
+      POJ: "Choâⁿ-chiu An-khe tsio̍h pâi chhiang"
+      original: "泉州安溪石牌庄"
+      modify01: "泉州安溪石牌庄"
+  45:
+    unkha: i
+    1:
+      POJ: "Chiu Sêng sī góa ê miâ-sèⁿ"
+      original: "周成是我兮名姓"
+      modify01: "周成是我的名姓"
+    2:
+      POJ: "khòe lâi Tâi-oân siūⁿ thàn chîⁿ"
+      original: "過來台灣想趁錢"
+      modify01: "過來台灣想趁錢"
+    3:
+      POJ: "in uī teh tio̍h Koeh-á-mī"
+      original: "因為塊着郭仔麵"
+      modify01: "因為咧着郭仔麵"
+    4:
+      POJ: "chîⁿ liáu nān tit khòe ji̍t kî"
+      original: "錢了難得過日期"
+      modify01: "錢了難得過日期"
+  46:
+    unkha: i
+    1:
+      POJ: "lí góa pêⁿ-pêⁿ an nî seⁿ"
+      original: "汝我平平安年生"
+      modify01: "汝我平平按年生"
+    2:
+      POJ: "nā ū seⁿ miā kiaⁿ bô chîⁿ"
+      original: "那有生命驚無錢"
+      modify01: "那有生命驚無錢"
+    3:
+      POJ: "sèⁿ Ông miâ kîn góa miâ jī"
+      original: "姓王名根我名字"
+      modify01: "姓王名根我名字"
+    4:
+      POJ: "lí góa lī lâng ūn chin tîⁿ"
+      original: "汝我二人運眞纒"
+      modify01: "汝我二人運眞纒"
+  47:
+    unkha: ang
+    1:
+      POJ: "goân chá A tiⁿ teh thàn chia̍h"
+      original: "原早阿甜塊趁食"
+      modify01: "原早阿甜咧賺食"
+    2:
+      POJ: "khòaⁿ góa seng-lí chin gâu gia̍h"
+      original: "看我生理眞肴夯"
+      modify01: "看我生理眞𠢕夯"
+    3:
+      POJ: "i chhù kah góa sio keh piah"
+      original: "伊厝甲我相隔壁"
+      modify01: "伊厝佮我相隔壁"
+    4:
+      POJ: "khòaⁿ góa hòe chhut kui cha̍p chhia"
+      original: "看我貨出歸十車"
+      modify01: "看我貨出規十車"
+  48:
+    unkha: ai
+    1:
+      POJ: "cha bó͘ hái-kháu chin lī hāi"
+      original: "查某海口眞利害"
+      modify01: "查某海口眞利害"
+    2:
+      POJ: "saⁿ tńg lī oat m̄ sî lâi"
+      original: "三返二越不時來"
+      modify01: "三返二越不時來"
+    3:
+      POJ: "khòaⁿ i lâng hêng to bē pháiⁿ"
+      original: "看伊人形都袂呆"
+      modify01: "看伊人形都袂歹"
+    4:
+      POJ: "góa chiah ū khì kah i khai"
+      original: "我即有去甲伊開"
+      modify01: "我才有去甲伊開"
+  49:
+    unkha: e
+    1:
+      POJ: "kóe-chí kāi tī tio̍h teh phuè"
+      original: "果子皆治著塊配"
+      modify01: "果囝皆佇著咧配"
+    2:
+      POJ: "beh khai beh iōng chū i the̍h"
+      original: "卜開卜用由伊提"
+      modify01: "欲開欲用由伊提"
+    3:
+      POJ: "liáu khì chi̍t bān sì chhiang peh"
+      original: "了去一萬四千八"
+      modify01: "了去一萬四千八"
+    4:
+      POJ: "koh hō͘ i hiau chiah ū soe"
+      original: "閣乎伊僥即有衰"
+      modify01: "閣予伊僥才有衰"
+  50:
+    unkha: o
+    1:
+      POJ: "kim lán m̄ thang siūⁿ tóe-lō͘"
+      original: "今咱不通想短路"
+      modify01: "今咱不通想短路"
+    2:
+      POJ: "sin su góa iā lī saⁿ goân"
+      original: "身軀我野二三元"
+      modify01: "身軀我野二三元"
+    3:
+      POJ: "lâi chē hoé-chhia chiam mih kàu"
+      original: "來坐火車粘乜到"
+      modify01: "來坐火車粘乜到"
+    4:
+      POJ: "ji̍p mn̄g Ông Kîn ké chiau-ho"
+      original: "入門王根假招呼"
+      modify01: "入門王根假招呼"
+  51:
+    unkha: iu
+    1:
+      POJ: "ké kah ê thî kah ê khàu"
+      original: "假甲兮啼甲兮哭"
+      modify01: "假甲的啼甲的哭"
+    2:
+      POJ: "hoé-sio koh chài tio̍h chha̍t thau"
+      original: "火燒閣再着賊偷"
+      modify01: "火燒閣再着賊偷"
+    3:
+      POJ: "pī chha̍t thau khì lóng châu kàu"
+      original: "被賊偷去朗巢到"
+      modify01: "被賊偷去朗巢到"
+    4:
+      POJ: "bô lâng chit khóan sio chiah châu"
+      original: "無人只欵燒即巢"
+      modify01: "無人只欵燒才巢"
+  52:
+    unkha: io
+    1:
+      POJ: "hō͘ chha̍t thau khì chôan tāng iàu"
+      original: "乎賊偷去全重要"
+      modify01: "予賊偷去全重要"
+    2:
+      POJ: "bô lâng chit khóan chiah soe siào"
+      original: "無人只欵即衰邵"
+      modify01: "無人只欵才衰邵"
+    3:
+      POJ: "chhun kho sió khó sio bô liáu"
+      original: "伸柯小可燒無了"
+      modify01: "伸柯小可燒無了"
+    4:
+      POJ: "siūⁿ tio̍h keh sim hoé nān siau"
+      original: "想着格心火難消"
+      modify01: "想着格心火難消"
+  53:
+    unkha: i
+    1:
+      POJ: "chit uī kiù góa chiah bô sí"
+      original: "這位救我即無死"
+      modify01: "這位救我才無死"
+    2:
+      POJ: "eng kāi lán tio̍h tap siā i"
+      original: "英皆咱着答謝伊"
+      modify01: "應該咱着答謝伊"
+    3:
+      POJ: "āu lâi kiat-pài chò hiaⁿ-tī"
+      original: "後來結拜做兄弟"
+      modify01: "後來結拜做兄弟"
+    4:
+      POJ: "góa chin m̄ hàu ê kiáⁿ jî"
+      original: "我眞不孝兮子兒"
+      modify01: "我眞不孝的囝兒"
+  54:
+    unkha: an
+    1:
+      POJ: "thài hôa thiaⁿ tio̍h kóng chit khóan"
+      original: "泰華听着廣這欵"
+      modify01: "泰華聽着講這欵"
+    2:
+      POJ: "chîⁿ liáu ū miā bián pi koan"
+      original: "錢了有命免悲觀"
+      modify01: "錢了有命免悲觀"
+    3:
+      POJ: "lín khì Tâi-pak khai tê kóan"
+      original: "恁去台北開茶舘"
+      modify01: "恁去台北開茶館"
+    4:
+      POJ: "pún chîⁿ góa chiah kā lín sng"
+      original: "本錢我即共恁拴"
+      modify01: "本錢我才共恁拴"
+  55:
+    unkha: ang
+    1:
+      POJ: "chit uī sī lán ê un-lâng"
+      original: "這位是咱兮恩人"
+      modify01: "這位是咱的恩人"
+    2:
+      POJ: "tio̍h lâi chàn Sêng i mā thang"
+      original: "着來賛成伊嗎通"
+      modify01: "着來賛成伊嗎通"
+    3:
+      POJ: "chū-pún piān piān chui ē tāng"
+      original: "資本便便最下重"
+      modify01: "資本便便最下重"
+    4:
+      POJ: "Tâi-pak sòe tiàm khai tê-hâng"
+      original: "台北稅店開茶行"
+      modify01: "台北稅店開茶行"
+  56:
+    unkha: e
+    1:
+      POJ: "tia tia ū pún beh lán chò"
+      original: "爹爹有本卜咱做"
+      modify01: "爹爹有本欲咱做"
+    2:
+      POJ: "bô kàu chiah koh lâi kāi the̍h"
+      original: "無到即閣來皆提"
+      modify01: "無到才閣來皆提"
+    3:
+      POJ: "thàn ū chit khóan ê ki ē"
+      original: "趁有這欵兮机會"
+      modify01: "趁有這欵的机會"
+    4:
+      POJ: "sòe tiàm Tâi-pak Tiâu-iông-ke"
+      original: "稅店台北朝陽街"
+      modify01: "稅店台北朝陽街"
+  57:
+    unkha: ang
+    1:
+      POJ: "sòe tiàm chit uī chin hiòng iông"
+      original: "稅店只位眞向揚"
+      modify01: "稅店只位眞向揚"
+    2:
+      POJ: "khòaⁿ ji̍t chi̍u beh soah khai-tiuⁿ"
+      original: "看日就卜煞開張"
+      modify01: "看日就欲煞開張"
+    3:
+      POJ: "chì chhiap nā kah ū sin-iōng"
+      original: "至接那甲有信用"
+      modify01: "至接那甲有信用"
+    4:
+      POJ: "seng-lí kài tó Tâi-pak tiong"
+      original: "生理界倒台北中"
+      modify01: "生理界倒台北中"
+  58:
+    unkha: ian
+    1:
+      POJ: "Chiu Sêng tê-hâng chui hoat-tián"
+      original: "周成茶行最發展"
+      modify01: "周成茶行最發展"
+    2:
+      POJ: "m̄ sî m̄ ji̍t siūⁿ beh thiⁿ"
+      original: "不時不日想卜天"
+      modify01: "不時不日想欲天"
+    3:
+      POJ: "khah chá hō͘ lâng tah kah siān"
+      original: "恰早乎人撻甲搧"
+      modify01: "較早予人撻佮搧"
+    4:
+      POJ: "bô chì bô khì chin liáu jiân"
+      original: "無志無氣眞了然"
+      modify01: "無志無氣眞了然"
+  59:
+    unkha: i
+    1:
+      POJ: "kīn lâi chi̍t ē ū thàn chîⁿ"
+      original: "近來一下有趁錢"
+      modify01: "近來一下有趁錢"
+    2:
+      POJ: "bô siūⁿ khah chá khì hāng pian"
+      original: "無想恰早去奉編"
+      modify01: "無想較早去予編"
+    3:
+      POJ: "iā teh siàu siūⁿ Koeh-á-mī"
+      original: "野塊少想郭仔麵"
+      modify01: "野咧少想郭仔麵"
+    4:
+      POJ: "bīn phê bô kò͘ chîⁿ beh nî"
+      original: "面皮無故錢卜年"
+      modify01: "面皮無故錢欲年"
+  60:
+    unkha: i
+    1:
+      POJ: "kim ū chhut thâu ê ji̍t kiáⁿ"
+      original: "今有出頭兮日子"
+      modify01: "今有出頭的日囝"
+    2:
+      POJ: "beh chhōa Mī-á chò chhi jî"
+      original: "卜娶麵仔做妻兒"
+      modify01: "欲娶麵仔做妻兒"
+    3:
+      POJ: "phìn-kim khai khì bān chi̍t lī"
+      original: "聘金開去萬一二"
+      modify01: "聘金開去萬一二"
+    4:
+      POJ: "bô lâng chi̍t khóan kán khai chîⁿ"
+      original: "無人一欵敢開錢"
+      modify01: "無人一欵敢開錢"
+  61:
+    unkha: ang
+    1:
+      POJ: "Ông Kîn sǹg sī chiong-ti̍t lâng"
+      original: "王根算是忠直人"
+      modify01: "王根算是忠直人"
+    2:
+      POJ: "àm hūn Chiu Sêng pòaⁿ tiau kang"
+      original: "暗恨周成半刁工"
+      modify01: "暗恨周成半刁工"
+    3:
+      POJ: "hō͘ mī hāi kah beh thiàu káng"
+      original: "乎麵害甲卜跳港"
+      modify01: "予麵害甲欲跳港"
+    4:
+      POJ: "kán koh chhōa i lâi tê-hâng"
+      original: "敢閣娶伊來茶行"
+      modify01: "敢閣娶伊來茶行"
+  62:
+    unkha: an
+    1:
+      POJ: "Ge̍h-lí ba̍k chiu kim kim khòaⁿ"
+      original: "月裡目啁金金看"
+      modify01: "月裡目啁金金看"
+    2:
+      POJ: "tóe miā chit khóan ê sim-koaⁿ"
+      original: "短命這欵兮心肝"
+      modify01: "短命這欵的心肝"
+    3:
+      POJ: "m̄ chai Sêng pāi iā àn chóaⁿ"
+      original: "不知成敗野按盞"
+      modify01: "不知成敗野按盞"
+    4:
+      POJ: "chôan bô phoe sìn hôe Tn̂g-soaⁿ"
+      original: "全無批信回唐山"
+      modify01: "全無批信回唐山"
+  63:
+    unkha: in
+    1:
+      POJ: "chún góa bián chia̍h bô iàu kín"
+      original: "凖我免食無要緊"
+      modify01: "凖我免食無要緊"
+    2:
+      POJ: "mā tio̍h tòa liām pē-bó chhin"
+      original: "嗎着帶念父母親"
+      modify01: "嗎着帶念父母親"
+    3:
+      POJ: "chū khì chì kim bô phoe sìn"
+      original: "自去至今無批信"
+      modify01: "自去至今無批信"
+    4:
+      POJ: "iau siū tóe miā chin m̄ jîn"
+      original: "夭壽短命眞不仁"
+      modify01: "夭壽短命眞不仁"
+  64:
+    unkha: i
+    1:
+      POJ: "Sêng á chièng si̍t bô hó sí"
+      original: "成仔正實無好死"
+      modify01: "成仔正實無好死"
+    2:
+      POJ: "iā bô tòa liām lí chhi jî"
+      original: "也無帶念汝妻兒"
+      modify01: "也無帶念汝妻兒"
+    3:
+      POJ: "tang bóe kiáⁿ á lú nā lî"
+      original: "冬尾囝仔乳那離"
+      modify01: "冬尾囝仔乳那離"
+    4:
+      POJ: "tit khak beh lâi kah i tîⁿ"
+      original: "得確卜來甲伊纒"
+      modify01: "得確欲來甲伊纒"
+  65:
+    unkha: ing
+    1:
+      POJ: "Chiu Un khó͘ kah chì sin miā"
+      original: "周溫苦甲致身命"
+      modify01: "周溫苦甲致身命"
+    2:
+      POJ: "chhin-tâng chhiok-sun thè thàm-thiaⁿ"
+      original: "親同叔孫替探听"
+      modify01: "親同叔孫替探聽"
+    3:
+      POJ: "chit khóan kah lâng teh sǹg kiáⁿ"
+      original: "這欵甲人塊算子"
+      modify01: "這欵甲人咧算囝"
+    4:
+      POJ: "m̄ jû bô seⁿ mā khah îng"
+      original: "不如無生嗎恰營"
+      modify01: "不如無生嗎較營"
+  66:
+    unkha: i
+    1:
+      POJ: "A-la̍k Tâi-oân khòaⁿ kah khì"
+      original: "阿六台灣看甲氣"
+      modify01: "阿六台灣看甲氣"
+    2:
+      POJ: "poah kang tńg lâi beh thang chai"
+      original: "撥工返來卜通知"
+      modify01: "撥工返來欲通知"
+    3:
+      POJ: "chhik seⁿ Chiu Sêng bē hiān sì"
+      original: "畜生周成袂現四"
+      modify01: "畜生周成袂現視"
+    4:
+      POJ: "kán tòa Tâi-oân chhōa sió-î"
+      original: "敢帶台灣娶小姨"
+      modify01: "敢帶台灣娶小姨"
+  67:
+    unkha: io
+    1:
+      POJ: "A-la̍k ê ōe kóng liáu liáu"
+      original: "阿六兮話廣了了"
+      modify01: "阿六的話講了了"
+    2:
+      POJ: "chhik seⁿ chin chièng bô chhàu-siào"
+      original: "畜生眞正無臭肖"
+      modify01: "畜生眞正無臭肖"
+    3:
+      POJ: "Tâi-pak cha bó͘ chhia tāng iàu"
+      original: "台北查某靴重要"
+      modify01: "台北查某遮重要"
+    4:
+      POJ: "chit chhù tōa sió pàng teh iá"
+      original: "這厝大小放塊飫"
+      modify01: "這厝大小放咧飫"
+  68:
+    unkha: i
+    1:
+      POJ: "chò lâng chin chièng bô chì-khì"
+      original: "做人眞正無志氣"
+      modify01: "做人眞正無志氣"
+    2:
+      POJ: "chit khóan bîng bîng sī tiau chîⁿ"
+      original: "這欵明明是刁池"
+      modify01: "這欵明明是刁池"
+    3:
+      POJ: "hō͘ lâng phah kah beh pòaⁿ sí"
+      original: "乎人打甲卜半死"
+      modify01: "予人打甲欲半死"
+    4:
+      POJ: "Ge̍h-lí Siông-ngô͘ mā m̄ tieh"
+      original: "月裡嫦娥嗎不碟"
+      modify01: "月裡嫦娥嗎不碟"
+  69:
+    unkha: un
+    1:
+      POJ: "Ge̍h-lí kīn chêng khǹg Chiu Un"
+      original: "月裡近前勸周溫"
+      modify01: "月裡近前勸周溫"
+    2:
+      POJ: "laū lâng sèⁿ tī tio̍h khah sûn"
+      original: "老人性弟着恰純"
+      modify01: "老人性地着較純"
+    3:
+      POJ: "chhao hân khòe to tó sî pún"
+      original: "抄煩過多倒時本"
+      modify01: "抄煩過多倒時本"
+    4:
+      POJ: "Ge̍h-lí ba̍k-sái chún pn̄g thun"
+      original: "月裡目屎準飯吞"
+      modify01: "月裡目屎準飯吞"
+  70:
+    unkha: ang
+    1:
+      POJ: "hân-nó͘ sin-thé tó tîm-tāng"
+      original: "煩惱身體倒沉重"
+      modify01: "煩惱身體倒沉重"
+    2:
+      POJ: "ka lāi to bô kúi ê lâng"
+      original: "家內都無幾个人"
+      modify01: "家內都無幾个人"
+    3:
+      POJ: "pháng-se góa khah kut lat thàn"
+      original: "紡紗我恰骨力趁"
+      modify01: "紡紗我較骨力趁"
+    4:
+      POJ: "pháiⁿ miā tú tio̍h hiau hiông ang"
+      original: "呆命拄着僥雄尫"
+      modify01: "歹命拄着僥雄尫"
+  71:
+    unkha: i
+    1:
+      POJ: "Ge̍h-lí sim lāi chin chièng khì"
+      original: "月裡心內眞正氣"
+      modify01: "月裡心內眞正氣"
+    2:
+      POJ: "ké pān chhiò bīn chhui gī gī"
+      original: "假辦笑面嘴義義"
+      modify01: "假辦笑面嘴義義"
+    3:
+      POJ: "pháng-se chit-pò͘ lâi tah-bī"
+      original: "紡紗織布來糴米"
+      modify01: "紡紗織布來糴米"
+    4:
+      POJ: "ka lāi m̄ bián iong bāng i"
+      original: "家內不免央望伊"
+      modify01: "家內不免央望伊"
+  72:
+    unkha: an
+    1:
+      POJ: "lí bián hân-nó͘ ka lāi sàn"
+      original: "汝免煩惱家內散"
+      modify01: "汝免煩惱家內散"
+    2:
+      POJ: "sin-thé tio̍h kò͘ khah pîng-an"
+      original: "身體着故恰平安"
+      modify01: "身體着故較平安"
+    3:
+      POJ: "sun-á chiam mih chi̍u tōa-hàn"
+      original: "孫仔粘乜就大漢"
+      modify01: "孫仔粘乜就大漢"
+    4:
+      POJ: "lán khah jín-nāi bô sio kan"
+      original: "咱恰忍耐無相干"
+      modify01: "咱較忍耐無相干"
+  73:
+    unkha: e
+    1:
+      POJ: "Chiu Un khì kah bē kóng ōe"
+      original: "周溫氣甲袂廣話"
+      modify01: "周溫氣甲袂講話"
+    2:
+      POJ: "koh chhōa khiok sī bô bûn-tê"
+      original: "閣娶却是無問題"
+      modify01: "閣娶却是無問題"
+    3:
+      POJ: "chi̍t khùn chîⁿ thàn chhia nî to"
+      original: "一困錢趁靴年多"
+      modify01: "一困錢趁靴年多"
+    4:
+      POJ: "khó okh bô kah chi̍t tiuⁿ-phoe"
+      original: "可惡無甲一張批"
+      modify01: "可惡無甲一張批"
+  74:
+    unkha: u
+    1:
+      POJ: "koán i thàn chîⁿ bô ji̍p chhù"
+      original: "管伊趁錢無入厝"
+      modify01: "管伊趁錢無入厝"
+    2:
+      POJ: "hân-nó͘ sún hāi lán sin su"
+      original: "煩惱損害咱身軀"
+      modify01: "煩惱損害咱身軀"
+    3:
+      POJ: "kiáⁿ jî m̄ hàu iong sim-pô͘"
+      original: "子兒不孝央心匏"
+      modify01: "囝兒不孝央心匏"
+    4:
+      POJ: "hūn góa tú tio̍h pháiⁿ tiong-hu"
+      original: "恨我拄着呆丈夫"
+      modify01: "恨我拄着歹丈夫"
+  75:
+    unkha: e
+    1:
+      POJ: "chit khóan sim-pô͘ chiah hiân ē"
+      original: "這欵心匏即賢會"
+      modify01: "這欵心匏才賢會"
+    2:
+      POJ: "chhik seⁿ chū khì chôan bô phoe"
+      original: "畜生自去全無批"
+      modify01: "畜生自去全無批"
+    3:
+      POJ: "kái khǹg tia tia bián khó͘ chhiet"
+      original: "改勸爹爹免苦切"
+      modify01: "改勸爹爹免苦切"
+    4:
+      POJ: "hân-nó͘ saⁿ tang bē chia̍h chok"
+      original: "煩惱三噹袂食粥"
+      modify01: "煩惱三冬袂食粥"
+  76:
+    unkha: o
+    1:
+      POJ: "góa lâi gia̍h chiam bóng chiam tō͘"
+      original: "我來夯針罔暫度"
+      modify01: "我來夯針罔暫度"
+    2:
+      POJ: "bô bī chiah lâi chia̍h be̍h-hô͘"
+      original: "無米即來食麥糊"
+      modify01: "無米才來食麥糊"
+    3:
+      POJ: "bô siūⁿ lín pē kah lín bó͘"
+      original: "無想恁爸甲恁某"
+      modify01: "無想恁爸佮恁某"
+    4:
+      POJ: "ū chîⁿ Tâi-oân ê hiáu so"
+      original: "有錢台灣兮曉蘇"
+      modify01: "有錢台灣的曉蘇"
+  77:
+    unkha: ai
+    1:
+      POJ: "lín bó͘ tuì lí kám ê pháiⁿ"
+      original: "恁某對汝感兮呆"
+      modify01: "恁某對汝感的歹"
+    2:
+      POJ: "koh chhōa kī-nó͘ tōa m̄ kāi"
+      original: "閣娶妓女大不皆"
+      modify01: "閣娶妓女大不皆"
+    3:
+      POJ: "beh khì to chai lán chhù lāi"
+      original: "卜去都知咱厝內"
+      modify01: "欲去都知咱厝內"
+    4:
+      POJ: "ū thàn bô siūⁿ beh tńg lâi"
+      original: "有趁無想卜返來"
+      modify01: "有趁無想欲返來"
+  78:
+    unkha: ang
+    1:
+      POJ: "Chiu Un sin-thé tó tîm-tāng"
+      original: "周溫身體倒沉重"
+      modify01: "周溫身體倒沉重"
+    2:
+      POJ: "kiû-sîn mn̄g-hut bô chái kang"
+      original: "求神問佛無彩工"
+      modify01: "求神問佛無彩工"
+    3:
+      POJ: "ba̍k chiu khie khì tio̍h bîn-bāng"
+      original: "目啁契去着眠夢"
+      modify01: "目啁契去着眠夢"
+    4:
+      POJ: "oan hūn in kiáⁿ chit iūⁿ lâng"
+      original: "怨恨因子這樣人"
+      modify01: "怨恨因囝這樣人"
+  79:
+    unkha: o
+    1:
+      POJ: "Chiu Un sin-thé i bē hó"
+      original: "周溫身體醫袂好"
+      modify01: "周溫身體醫袂好"
+    2:
+      POJ: "iú-hàu sim-pô͘ teh cheng chāi"
+      original: "有孝心匏塊爭皂"
+      modify01: "有孝心匏咧爭皂"
+    3:
+      POJ: "chèng thâu páiⁿ khí koh páiⁿ tó"
+      original: "症頭反起閣反倒"
+      modify01: "症頭反起閣反倒"
+    4:
+      POJ: "khòaⁿ chit piān sè miā ē bô"
+      original: "看這辨世命下無"
+      modify01: "看這辨世命下無"
+  80:
+    unkha: i
+    1:
+      POJ: "Ge̍h-lí kiâⁿ hiah chhin khòaⁿ kiàn"
+      original: "月裡行瓦親看見"
+      modify01: "月裡行瓦親看見"
+    2:
+      POJ: "tia tia nā thang an nî seⁿ"
+      original: "爹爹那通安年生"
+      modify01: "爹爹那通按年生"
+    3:
+      POJ: "hiau hāng gâ-chāi ka ngē ngē"
+      original: "僥倖牙皂咬硬硬"
+      modify01: "僥倖牙皂咬硬硬"
+    4:
+      POJ: "tōa siaⁿ kín kiò chièng chhù-pinn"
+      original: "大聲緊叫正厝邊"
+      modify01: "大聲緊叫正厝邊"
+  81:
+    unkha: oa
+    1:
+      POJ: "tia tia nā thang pàng cha góa"
+      original: "爹爹那通放拶我"
+      modify01: "爹爹那通放逐我"
+    2:
+      POJ: "sun-á chin iù ào thoa-bôa"
+      original: "孫仔眞幼奧拖磨"
+      modify01: "孫仔眞幼奧拖磨"
+    3:
+      POJ: "khòaⁿ beh hô sî ê tit tōa"
+      original: "看卜何時兮得大"
+      modify01: "看欲何時的得大"
+    4:
+      POJ: "iau siū Sêng á pàng góa thoa"
+      original: "夭壽成仔放我拖"
+      modify01: "夭壽成仔放我拖"
+  82:
+    unkha: eng
+    1:
+      POJ: "chhù-pinn thâu-bóe chin tâng chêng"
+      original: "厝邊頭尾眞同情"
+      modify01: "厝邊頭尾眞同情"
+    2:
+      POJ: "thiaⁿ góa chi̍t hoah lâng kui kông"
+      original: "听我一吪人歸宮"
+      modify01: "聽我一吪人規宮"
+    3:
+      POJ: "thî thî khàu khàu bô lō͘ iōng"
+      original: "啼啼哭哭無路用"
+      modify01: "啼啼哭哭無路用"
+    4:
+      POJ: "lâng kóng kiàn sí m̄ hio̍h seⁿ"
+      original: "人廣見死不復生"
+      modify01: "人講見死不復生"
+  83:
+    unkha: ai
+    1:
+      POJ: "chhin-tâng chhiok-sun kui chhù lāi"
+      original: "親同叔孫歸厝內"
+      modify01: "親同叔孫規厝內"
+    2:
+      POJ: "the̍h chîⁿ beh hō͘ i siu-tâi"
+      original: "提錢卜乎伊收埋"
+      modify01: "提錢欲予伊收埋"
+    3:
+      POJ: "kiò lâng siāng soaⁿ chhōe só͘ chāi"
+      original: "叫人上山找所在"
+      modify01: "叫人上山找所在"
+    4:
+      POJ: "khòaⁿ hó ji̍t kiáⁿ thang khì thâi"
+      original: "看好日子通去抬"
+      modify01: "看好日囝通去抬"
+  84:
+    unkha: an
+    1:
+      POJ: "chhù lāi kau tāi chhin-tâng koán"
+      original: "厝內交代親同管"
+      modify01: "厝內交代親同管"
+    2:
+      POJ: "sat sim chi̍u beh khòe Tâi-oân"
+      original: "殺心就卜過台灣"
+      modify01: "殺心就欲過台灣"
+    3:
+      POJ: "tóe miā sim-koaⁿ kán chit khóan"
+      original: "短命心肝敢這欵"
+      modify01: "短命心肝敢這欵"
+    4:
+      POJ: "kiàn bīn chi̍u beh kah i oan"
+      original: "見面就卜甲伊冤"
+      modify01: "見面就欲甲伊冤"
+  85:
+    unkha: au
+    1:
+      POJ: "pêⁿ ēng hong-sūn chiam mih kàu"
+      original: "平泳風順粘乜到"
+      modify01: "平穩風順粘乜到"
+    2:
+      POJ: "khòaⁿ tio̍h Tâi-oân luī chái lâu"
+      original: "看着台灣泪滓流"
+      modify01: "看着台灣泪滓流"
+    3:
+      POJ: "chûn lāi lâng-kheh hā hā hāu"
+      original: "船內人客夏夏哮"
+      modify01: "船內人客夏夏哮"
+    4:
+      POJ: "chiong kiáⁿ pē siāng kiang kah thâu"
+      original: "將子背上肩甲頭"
+      modify01: "將囝背上肩甲頭"
+  86:
+    unkha: eng
+    1:
+      POJ: "hō͘ bóe khí soaⁿ chi̍u thàm-thiaⁿ"
+      original: "戶尾起山就探听"
+      modify01: "戶尾起山就探聽"
+    2:
+      POJ: "bô thang chē chhia iōng pō͘-hêng"
+      original: "無通坐車用步行"
+      modify01: "無通坐車用步行"
+    3:
+      POJ: "bó kiáⁿ kán ē chiah pháiⁿ miā"
+      original: "母子簡下即呆命"
+      modify01: "母囝簡下才歹命"
+    4:
+      POJ: "chāi tit thang kàu Tōa-tiū-tiâⁿ"
+      original: "在得通到大稻埕"
+      modify01: "在得通到大稻埕"
+  87:
+    unkha: o
+    1:
+      POJ: "pak tō͘ teh iá chîⁿ iū bô"
+      original: "腹肚塊飫錢又無"
+      modify01: "腹肚咧飫錢又無"
+    2:
+      POJ: "uá lâng mn̄g penn hun Tâm poh"
+      original: "倚人門邊分淡薄"
+      modify01: "倚人門邊分淡薄"
+    3:
+      POJ: "chit kông hun bô piat kông thó"
+      original: "這宮分無別宮討"
+      modify01: "這宮分無別宮討"
+    4:
+      POJ: "hó sim lâi hun khit-chiah pô"
+      original: "好心來分乞食婆"
+      modify01: "好心來分乞食婆"
+  88:
+    unkha: o
+    1:
+      POJ: "pháiⁿ miā bô chia̍h kui ji̍t gō"
+      original: "呆命無食歸日餓"
+      modify01: "歹命無食規日餓"
+    2:
+      POJ: "khòaⁿ lín ū chok iā sī bô"
+      original: "看恁有粥亦是無"
+      modify01: "看恁有粥亦是無"
+    3:
+      POJ: "thâu-ke thâu-ke-niû chin hó"
+      original: "頭家頭家娘眞好"
+      modify01: "頭家頭家娘眞好"
+    4:
+      POJ: "góa sī hn̄g hiang khit-chiah pô"
+      original: "我是遠鄕乞食婆"
+      modify01: "我是遠鄕乞食婆"
+  89:
+    unkha: e
+    1:
+      POJ: "kiáⁿ jî sió hàn bô lāu-pē"
+      original: "子兒小漢無老爸"
+      modify01: "囝兒小漢無老爸"
+    2:
+      POJ: "bô chok kā lín hun kho tê"
+      original: "無粥共恁分柯茶"
+      modify01: "無粥共恁分柯茶"
+    3:
+      POJ: "thâu-ke thiaⁿ tio̍h góa teh soeh"
+      original: "頭家听着我塊說"
+      modify01: "頭家聽着我咧說"
+    4:
+      POJ: "té kah chi̍t oaⁿ khó thâu chok"
+      original: "底甲一碗考頭粥"
+      modify01: "底甲一碗考頭粥"
+  90:
+    unkha: au
+    1:
+      POJ: "kā lâng hun chok kiáⁿ chia̍h tà"
+      original: "共人分粥子食罩"
+      modify01: "共人分粥囝食飽"
+    2:
+      POJ: "chhun kùa oaⁿ té góa chí hâu"
+      original: "春卦碗底我止喉"
+      modify01: "剩過碗底我止喉"
+    3:
+      POJ: "Tâi-pak kiâⁿ beh chāi tit kàu"
+      original: "台北行卜在得到"
+      modify01: "台北行欲在得到"
+    4:
+      POJ: "chia̍h pá kiáⁿ pē siāng kiang thâu"
+      original: "食飽子背上肩頭"
+      modify01: "食飽囝背上肩頭"
+  91:
+    unkha: eng
+    1:
+      POJ: "siūⁿ tio̍h oan sin kā chhiet miā"
+      original: "想着怨身共切命"
+      modify01: "想着怨身共切命"
+    2:
+      POJ: "chiong kiáⁿ pē khí bóng koh kiâⁿ"
+      original: "將子背起罔閣行"
+      modify01: "將囝背起罔閣行"
+    3:
+      POJ: "lín tia bô siūⁿ lán bó kiáⁿ"
+      original: "恁爹無想咱母子"
+      modify01: "恁爹無想咱母囝"
+    4:
+      POJ: "thoa miā nā kiâⁿ nā thàm-thiaⁿ"
+      original: "拖命那行那探听"
+      modify01: "拖命那行那探聽"
+  92:
+    unkha: o
+    1:
+      POJ: "nā kiâⁿ nā hun pòaⁿ chia̍h gō"
+      original: "那行那分半食餓"
+      modify01: "那行那分半食餓"
+    2:
+      POJ: "siūⁿ kiàn ài chia̍h chîⁿ iū bô"
+      original: "想見愛食錢又無"
+      modify01: "想見愛食錢又無"
+    3:
+      POJ: "m̄ kán chhut bīn kā lâng thó"
+      original: "不敢出面共人討"
+      modify01: "不敢出面共人討"
+    4:
+      POJ: "tê-hâng m̄ chai khai tio̍h lâ"
+      original: "茶行不知開著灱"
+      modify01: "茶行不知開佇遐"
+  93:
+    unkha: eng
+    1:
+      POJ: "tòa chiah siuk khùn chiah koh kiâⁿ"
+      original: "帶者宿困即閣行"
+      modify01: "帶者宿困才閣行"
+    2:
+      POJ: "beh kā thâu-ke lín thàm-thiaⁿ"
+      original: "卜共頭家恁探听"
+      modify01: "欲共頭家恁探聽"
+    3:
+      POJ: "chho͘ kàu Tâi-oân m̄ chai iáⁿ"
+      original: "初到台灣不知影"
+      modify01: "初到台灣不知影"
+    4:
+      POJ: "chit tē hō chò síng ke miâ"
+      original: "這地號做省街名"
+      modify01: "這地號做啥街名"
+  94:
+    unkha: ang
+    1:
+      POJ: "êng lâng uî kah khie bô khia̍h"
+      original: "閒人圍甲契無隙"
+      modify01: "閒人圍甲契無隙"
+    2:
+      POJ: "thiaⁿ tio̍h thè i ba̍k kho͘ âng"
+      original: "听着替伊目篐紅"
+      modify01: "聽着替伊目篐紅"
+    3:
+      POJ: "chûn sī tio̍h sî chiah ji̍p káng"
+      original: "船是著時即入港"
+      modify01: "船是著時才入港"
+    4:
+      POJ: "Tâi-oân beh chhōe síng mih lâng"
+      original: "台灣卜尋省乜人"
+      modify01: "台灣欲尋省乜人"
+  95:
+    unkha: e
+    1:
+      POJ: "chioh mn̄g thâu-ke kúi kù ōe"
+      original: "借問頭家幾句話"
+      modify01: "借問頭家幾句話"
+    2:
+      POJ: "gún ang tòa chāi Tiâu-iông-ke"
+      original: "阮尫帶在朝陽街"
+      modify01: "阮尫帶在朝陽街"
+    3:
+      POJ: "thiaⁿ kóng tê-hâng tī teh chò"
+      original: "听廣茶行治塊做"
+      modify01: "聽講茶行佇咧做"
+    4:
+      POJ: "iā bô kiâ kah chi̍t tiuⁿ-phoe"
+      original: "也無寄甲一張批"
+      modify01: "也無寄甲一張批"
+  96:
+    unkha: ang
+    1:
+      POJ: "Chiu Sêng sī góa ê chhin ang"
+      original: "周成是我兮親尫"
+      modify01: "周成是我的親尫"
+    2:
+      POJ: "kóng tī Tâi-pak khai tê-hâng"
+      original: "廣治台北開茶行"
+      modify01: "講佇台北開茶行"
+    3:
+      POJ: "i tòa só͘ chāi m̄ chai khia̍h"
+      original: "伊帶所在不知隙"
+      modify01: "伊帶所在不知隙"
+    4:
+      POJ: "hó sim bài mn̄g lín chièng lâng"
+      original: "好心拜問恁正人"
+      modify01: "好心拜問恁正人"
+  97:
+    unkha: o
+    1:
+      POJ: "Chiu Sêng jī ūn chin chièng hó"
+      original: "周成字運眞正好"
+      modify01: "周成字運眞正好"
+    2:
+      POJ: "chhun tê tōa thàn m̄ sī bô"
+      original: "春茶大趁不是無"
+      modify01: "春茶大趁不是無"
+    3:
+      POJ: "Gōng-thâu thiaⁿ tio̍h kàn kah só"
+      original: "戇頭听着諫甲燥"
+      modify01: "戇頭聽着諫佮燥"
+    4:
+      POJ: "bô siūⁿ lí sī khit-chiah pô"
+      original: "無想汝是乞食婆"
+      modify01: "無想汝是乞食婆"
+  98:
+    unkha: ai
+    1:
+      POJ: "tú tio̍h Chiu Sêng tio̍h tiàm lāi"
+      original: "拄着周成著店內"
+      modify01: "拄着周成著店內"
+    2:
+      POJ: "thiaⁿ lâng teh só kiâⁿ chhut lâi"
+      original: "听人塊燥行出來"
+      modify01: "聽人咧燥行出來"
+    3:
+      POJ: "chi̍u mn̄g Gōng-thâu síng mih tāi"
+      original: "就問戇頭省乜代"
+      modify01: "就問戇頭省乜代"
+    4:
+      POJ: "Gōng-thâu soeh hō͘ thâu-ke chai"
+      original: "戇頭說乎頭家知"
+      modify01: "戇頭說予頭家知"
+  99:
+    unkha: un
+    1:
+      POJ: "Ge̍h-lí kiàn tio̍h in ang bīn"
+      original: "月裡見着因尫面"
+      modify01: "月裡見着因尫面"
+    2:
+      POJ: "chi̍u kiò Sêng á góa hu kun"
+      original: "就叫成仔我夫君"
+      modify01: "就叫成仔我夫君"
+    3:
+      POJ: "lí lâi chiah kú bô phoe sìn"
+      original: "汝來即久無批信"
+      modify01: "汝來才久無批信"
+    4:
+      POJ: "tia tia kim nî chiah khòe sin"
+      original: "爹爹今年即過身"
+      modify01: "爹爹今年才過身"
+  100:
+    unkha: ang
+    1:
+      POJ: "Chiu Sêng kiàn siàu bīn soah âng"
+      original: "周成見少面煞紅"
+      modify01: "周成見笑面煞紅"
+    2:
+      POJ: "páiⁿ kóng chū-pún kui cha̍p bān"
+      original: "反廣資本歸十萬"
+      modify01: "反講資本規十萬"
+    3:
+      POJ: "síng lâng sī lí ê chhin ang"
+      original: "省人是汝兮親尫"
+      modify01: "省人是汝的親尫"
+    4:
+      POJ: "kán sī lí jīn m̄ tio̍h lâng"
+      original: "敢是汝認不着人"
+      modify01: "敢是汝認不着人"
+  101:
+    unkha: o
+    1:
+      POJ: "lí beh Tâi-oân chò thâu lō͘"
+      original: "汝卜台灣做頭路"
+      modify01: "汝欲台灣做頭路"
+    2:
+      POJ: "chioh-chîⁿ hō͘ lí chò chûn-cho"
+      original: "借錢乎汝做船租"
+      modify01: "借錢予汝做船租"
+    3:
+      POJ: "tóe miā lí kán hiau lín bó͘"
+      original: "短命汝敢僥恁某"
+      modify01: "短命汝敢僥恁某"
+    4:
+      POJ: "khiêm sng khó͘ chhián bô kong-lô"
+      original: "儉酸苦淺無功勞"
+      modify01: "儉酸苦淺無功勞"
+  102:
+    unkha: i
+    1:
+      POJ: "Chiu Sêng kiàn siàu páiⁿ siū khì"
+      original: "周成見少反受氣"
+      modify01: "周成見笑反受氣"
+    2:
+      POJ: "ji̍p khì têng tiâu gia̍h chi̍t chi"
+      original: "入去籐條夯一支"
+      modify01: "入去籐條夯一支"
+    3:
+      POJ: "siūⁿ beh hoa̍t hoa̍t kāi phah sí"
+      original: "想卜活活皆打死"
+      modify01: "想欲活活皆打死"
+    4:
+      POJ: "chiah kiò Gōng-thâu khì phah i"
+      original: "即叫戇頭去打伊"
+      modify01: "才叫戇頭去打伊"
+  103:
+    unkha: iang
+    1:
+      POJ: "Ge̍h-lí chhut siaⁿ chi̍t ē nāu"
+      original: "月裡出聲一下兩"
+      modify01: "月裡出聲一下兩"
+    2:
+      POJ: "tóe miā lí chin bô thiⁿ-liông"
+      original: "短命汝眞無天良"
+      modify01: "短命汝眞無天良"
+    3:
+      POJ: "bô kah chi̍t si ê tō͘ liông"
+      original: "無甲一糸兮度量"
+      modify01: "無甲一絲的度量"
+    4:
+      POJ: "kā góa phah kah lóng sī sioⁿ"
+      original: "共我打甲朗是傷"
+      modify01: "共我打甲朗是傷"
+  104:
+    unkha: au
+    1:
+      POJ: "Ông Kîn chhut lâi mā Gōng-thâu"
+      original: "王根出來罵戇頭"
+      modify01: "王根出來罵戇頭"
+    2:
+      POJ: "khit-chiah lō͘ hàn iā tio̍h kau"
+      original: "乞食路漢也着交"
+      modify01: "乞食路漢也着交"
+    3:
+      POJ: "m̄ thang chhia nî pháiⁿ chhui táu"
+      original: "不通靴年呆嘴斗"
+      modify01: "不通靴年歹嘴斗"
+    4:
+      POJ: "ū síng tāi chì tuì góa tâu"
+      original: "有省代志對我投"
+      modify01: "有省代志對我投"
+  105:
+    unkha: an
+    1:
+      POJ: "Ge̍h-lí thiaⁿ tio̍h kóng chit khóan"
+      original: "月裡听着廣這欵"
+      modify01: "月裡聽着講這欵"
+    2:
+      POJ: "chhiông thâu kàu bóe soeh chi̍t huan"
+      original: "從頭到尾說一番"
+      modify01: "從頭到尾說一番"
+    3:
+      POJ: "siūⁿ tio̍h tóe miā chin m̄ goān"
+      original: "想着短命眞不願"
+      modify01: "想着短命眞不願"
+    4:
+      POJ: "chò i chhōa-bó͘ tiàm Tâi-oân"
+      original: "做伊娶某店台灣"
+      modify01: "做伊娶某店台灣"
+  106:
+    unkha: ai
+    1:
+      POJ: "Ông Kîn thiaⁿ kiàn chāi sim lāi"
+      original: "王根听見在心內"
+      modify01: "王根聽見在心內"
+    2:
+      POJ: "chit sū piat lâng thang m̄ chai"
+      original: "這事別人通不知"
+      modify01: "這事別人通不知"
+    3:
+      POJ: "Sêng á kah góa tâng kiat-pài"
+      original: "成仔甲我同結拜"
+      modify01: "成仔佮我同結拜"
+    4:
+      POJ: "só só tio̍h sî chē chûn lâi"
+      original: "嫂嫂著時坐船來"
+      modify01: "嫂嫂著時坐船來"
+  107:
+    unkha: ang
+    1:
+      POJ: "só só siū khì sī m̄ thang"
+      original: "嫂嫂受氣是不通"
+      modify01: "嫂嫂受氣是不通"
+    2:
+      POJ: "lâi kú bē jīn lí chi̍t lâng"
+      original: "來久袂認汝一人"
+      modify01: "來久袂認汝一人"
+    3:
+      POJ: "Ông Kîn khǹg i bián khó͘ thiàⁿ"
+      original: "王根勸伊免苦痛"
+      modify01: "王根勸伊免苦痛"
+    4:
+      POJ: "kiàn bīn pháiⁿ chhui sī m̄ thang"
+      original: "見面呆嘴是不通"
+      modify01: "見面歹嘴是不通"
+  108:
+    unkha: aⁿ
+    1:
+      POJ: "chit ê sī i chhin-seⁿ kiáⁿ"
+      original: "只个是伊親生子"
+      modify01: "只个是伊親生囝"
+    2:
+      POJ: "kū nî chiah seⁿ iā bē kiâⁿ"
+      original: "舊年即生野袂行"
+      modify01: "舊年才生野袂行"
+    3:
+      POJ: "ji̍p khì hâng-kông chhiáⁿ chē tiāⁿ"
+      original: "入去房宮請坐定"
+      modify01: "入去房宮請坐定"
+    4:
+      POJ: "hun hù hóe kì tsuí kín khǹg"
+      original: "吩咐伙記水緊炾"
+      modify01: "吩咐伙計水緊炾"
+  109:
+    unkha: u
+    1:
+      POJ: "chit ê thâu-ke bó͘ in chhù"
+      original: "只个頭家某因厝"
+      modify01: "只个頭家某因厝"
+    2:
+      POJ: "chho͘ lâi lín tio̍h khah chiau hu"
+      original: "初來恁着恰招夫"
+      modify01: "初來恁着較招夫"
+    3:
+      POJ: "Ông Kîn koh chài teh hun hù"
+      original: "王根閣再塊吩咐"
+      modify01: "王根閣再咧吩咐"
+    4:
+      POJ: "chhōa thâu-ke-niû sé sin su"
+      original: "娶頭家娘洗身軀"
+      modify01: "娶頭家娘洗身軀"
+  110:
+    unkha: e
+    1:
+      POJ: "sé sin saⁿ-khò͘ hoān hó sè"
+      original: "洗身衫褲換好世"
+      modify01: "洗身衫褲換好世"
+    2:
+      POJ: "hu chhi ē bīn thang chia̍h tê"
+      original: "夫妻會面通食茶"
+      modify01: "夫妻會面通食茶"
+    3:
+      POJ: "ang-bó͘ hâng-kông teh tuì chē"
+      original: "尫某房宮塊對坐"
+      modify01: "尫某房宮咧對坐"
+    4:
+      POJ: "chôan bô gôn khí siâm mâ ê"
+      original: "全無言起什麼个"
+      modify01: "全無言起什麼个"
+  111:
+    unkha: iang
+    1:
+      POJ: "Gōng-thâu sim lāi àm àm siūⁿ"
+      original: "戇頭心內暗暗想"
+      modify01: "戇頭心內暗暗想"
+    2:
+      POJ: "páu khì pò in thâu-ke-niû"
+      original: "走去報因頭家娘"
+      modify01: "走去報因頭家娘"
+    3:
+      POJ: "thâu-ke chit khóan beh chái iūⁿ"
+      original: "頭家這欵卜宰樣"
+      modify01: "頭家這欵欲宰樣"
+    4:
+      POJ: "sio hah ang sè bô bóe chhiuh"
+      original: "相蛤尫婿無尾鰍"
+      modify01: "相蛤尫婿無尾鰍"
+  112:
+    unkha: ai
+    1:
+      POJ: "Mī-á thiaⁿ tio̍h chit châng tāi"
+      original: "麵仔听着這層代"
+      modify01: "麵仔聽着這層代"
+    2:
+      POJ: "chha lâng khì kiò Chiu Sêng lâi"
+      original: "差人去叫周成來"
+      modify01: "差人去叫周成來"
+    3:
+      POJ: "góa m̄ chiàm lâng ê ang sè"
+      original: "我不占人兮尫婿"
+      modify01: "我不占人的尫婿"
+    4:
+      POJ: "lín khì kui ka chiah eng kāi"
+      original: "恁去歸家即英皆"
+      modify01: "恁去規家才應該"
+  113:
+    unkha: e
+    1:
+      POJ: "góa kóng lí thiaⁿ chiah siông sè"
+      original: "我廣汝听即詳細"
+      modify01: "我講汝聽才詳細"
+    2:
+      POJ: "i lâi Tâi-oân thâu chi̍t hôe"
+      original: "伊來台灣頭一回"
+      modify01: "伊來台灣頭一回"
+    3:
+      POJ: "in ang sī góa ê chhiok peh"
+      original: "因尫是我兮叔伯"
+      modify01: "因尫是我的叔伯"
+    4:
+      POJ: "kóng bē chhiⁿ chho͘ chhi lô lô"
+      original: "廣袂清楚莿螺螺"
+      modify01: "講袂清楚莿螺螺"
+  114:
+    unkha: i
+    1:
+      POJ: "tī gún ba̍k chêng khòaⁿ kiàn kiàn"
+      original: "治阮目前看見見"
+      modify01: "佇阮目前看見見"
+    2:
+      POJ: "tuì góa kóng ōe bô si̍t si"
+      original: "對我廣話無實施"
+      modify01: "對我講話無實施"
+    3:
+      POJ: "chi̍u chiong lín bó͘ àm hāi sí"
+      original: "就將恁某暗害死"
+      modify01: "就將恁某暗害死"
+    4:
+      POJ: "góa chiah goān chò lí chhi jî"
+      original: "我即願做汝妻兒"
+      modify01: "我才願做汝妻兒"
+  115:
+    unkha: i
+    1:
+      POJ: "lō͘ pāng nâ góa chún tōa ti"
+      original: "路傍拿我準大猪"
+      modify01: "路傍拿我準大猪"
+    2:
+      POJ: "chhoàn kóng ê ōe chôan hi sû"
+      original: "串廣兮話全虛詞"
+      modify01: "串講的話全虛詞"
+    3:
+      POJ: "ū liām Mī-á hó chêng ì"
+      original: "有念麵仔好情意"
+      modify01: "有念麵仔好情意"
+    4:
+      POJ: "tio̍h chiong lín bó͘ lâi kāi tû"
+      original: "着將恁某來皆除"
+      modify01: "着將恁某來皆除"
+  116:
+    unkha: an
+    1:
+      POJ: "Gōng-thâu ti tō͘ phóng chi̍t oaⁿ"
+      original: "戇頭猪肚捧一碗"
+      modify01: "戇頭猪肚捧一碗"
+    2:
+      POJ: "kiàn tio̍h Ge̍h-lí chi̍u lo̍h lān"
+      original: "見着月裡就落爛"
+      modify01: "見着月裡就落爛"
+    3:
+      POJ: "kóng lí bīn sek chin pháiⁿ khòaⁿ"
+      original: "廣汝面色眞呆看"
+      modify01: "講汝面色眞歹看"
+    4:
+      POJ: "Tâi-oân m̄ pí lán Tn̂g-soaⁿ"
+      original: "台灣不比咱唐山"
+      modify01: "台灣不比咱唐山"
+  117:
+    unkha: o
+    1:
+      POJ: "chit oaⁿ liân-chí sam ti tō͘"
+      original: "這碗蓮子參猪肚"
+      modify01: "這碗蓮囝參猪肚"
+    2:
+      POJ: "chia̍h tio̍h khai pî chhui bē phô͘"
+      original: "食着開脾嘴袂舖"
+      modify01: "食着開脾嘴袂舖"
+    3:
+      POJ: "thâu-ke bó͘ kiáⁿ chin ū kò͘"
+      original: "頭家某子眞有故"
+      modify01: "頭家某囝眞有故"
+    4:
+      POJ: "ài lí pî peh lâng tōa kho͘"
+      original: "愛汝肥白人大篐"
+      modify01: "愛汝肥白人大篐"
+  118:
+    unkha: ai
+    1:
+      POJ: "Ge̍h-lí m̄ chai kah pòaⁿ hāng"
+      original: "月裡不知甲半項"
+      modify01: "月裡不知甲半項"
+    2:
+      POJ: "tiong-hu hó ì chha lâng lâi"
+      original: "丈夫好意差人來"
+      modify01: "丈夫好意差人來"
+    3:
+      POJ: "kui oaⁿ chia̍h lo̍h pak tō͘ lāi"
+      original: "歸碗食落腹肚內"
+      modify01: "規碗食落腹肚內"
+    4:
+      POJ: "chiah sî kan khó͘ chiah ē chai"
+      original: "即時干苦即下知"
+      modify01: "才時艱苦才下知"
+  119:
+    unkha: eng
+    1:
+      POJ: "chia̍h tio̍h to̍k-io̍h sī bîng bîng"
+      original: "食着毒藥是明明"
+      modify01: "食着毒藥是明明"
+    2:
+      POJ: "chiah sî thó͘ kah kui hâng-kông"
+      original: "即時吐甲歸房宮"
+      modify01: "才時吐甲規房宮"
+    3:
+      POJ: "tóe miā chûn pān beh choat-chíng"
+      original: "短命拵辦卜絕種"
+      modify01: "短命拵辦欲絕種"
+    4:
+      POJ: "nā sí beh nâ lí Chiu Sêng"
+      original: "那死卜拿汝周成"
+      modify01: "那死欲拿汝周成"
+  120:
+    unkha: oa
+    1:
+      POJ: "tóe miā chhiān lâng lâi hāi góa"
+      original: "短命賤人來害我"
+      modify01: "短命賤人來害我"
+    2:
+      POJ: "hāi góa kan khó͘ teh cha pao"
+      original: "害我干苦塊拶拔"
+      modify01: "害我艱苦咧拶拔"
+    3:
+      POJ: "châng tō͘ chhin chhiūⁿ to teh kùa"
+      original: "腸肚親像刀塊刈"
+      modify01: "腸肚親像刀咧刈"
+    4:
+      POJ: "chún chún ē sí nān tit thoa"
+      original: "准准下死難得拖"
+      modify01: "准准下死難得拖"
+  121:
+    unkha: an
+    1:
+      POJ: "kiáⁿ lí nâ góa kim kim khòaⁿ"
+      original: "子汝拿我金金看"
+      modify01: "囝汝拿我金金看"
+    2:
+      POJ: "hūn lín laū pē káu-sim-koaⁿ"
+      original: "恨恁老父狗心肝"
+      modify01: "恨恁老父狗心肝"
+    3:
+      POJ: "hāi lán bó kiáⁿ lâi phah sàn"
+      original: "害咱母子來打散"
+      modify01: "害咱母囝來打散"
+    4:
+      POJ: "góa sí khit khai kiáⁿ ko-toaⁿ"
+      original: "我死克開子孤單"
+      modify01: "我死克開囝孤單"
+  122:
+    unkha: oa
+    1:
+      POJ: "chhe hong phok ji̍t kiáⁿ ê tōa"
+      original: "吹風曝日子兮大"
+      modify01: "吹風曝日囝的大"
+    2:
+      POJ: "bô chái lín bó siū thoa-bôa"
+      original: "無彩恁母受拖磨"
+      modify01: "無彩恁母受拖磨"
+    3:
+      POJ: "bāng kiáⁿ chhōe pē thang khòaⁿ hoa̍t"
+      original: "望子尋父通看活"
+      modify01: "望囝尋父通看活"
+    4:
+      POJ: "bô gî lí bó pàng kiáⁿ thoa"
+      original: "無疑汝母放子拖"
+      modify01: "無疑汝母放囝拖"
+  123:
+    unkha: an
+    1:
+      POJ: "chiong kiáⁿ chhiú kut khiān koân koân"
+      original: "將子手骨牽權權"
+      modify01: "將囝手骨牽權權"
+    2:
+      POJ: "kau tāi góa kiáⁿ lí chi̍t huan"
+      original: "交代我子汝一番"
+      modify01: "交代我囝汝一番"
+    3:
+      POJ: "lín bó sí khì chin m̄ goān"
+      original: "恁母死去眞不願"
+      modify01: "恁母死去眞不願"
+    4:
+      POJ: "tn̂g Sêng thè bó kāi pò oan"
+      original: "長成替母皆報冤"
+      modify01: "長成替母皆報冤"
+  124:
+    unkha: iau
+    1:
+      POJ: "kiáⁿ lí tn̂g Sêng tio̍h ê hiáu"
+      original: "子汝長成着兮曉"
+      modify01: "囝汝長成着的曉"
+    2:
+      POJ: "oan-chhiû tio̍h pò thâu chi̍t tiâu"
+      original: "冤仇着報頭一條"
+      modify01: "冤仇着報頭一條"
+    3:
+      POJ: "ū ōe kau tāi kiáⁿ jî liáu"
+      original: "有話交代子兒了"
+      modify01: "有話交代囝兒了"
+    4:
+      POJ: "chi̍t sî choat miā óng kiú-siau"
+      original: "一時絕命往九霄"
+      modify01: "一時絕命往九霄"
+  125:
+    unkha: eng
+    1:
+      POJ: "Gōng-thâu lâi teh pò Chiu Sêng"
+      original: "戇頭來塊報周成"
+      modify01: "戇頭來咧報周成"
+    2:
+      POJ: "Mī-á iā tú tio̍h hâng-kông"
+      original: "麵仔也拄著房宮"
+      modify01: "麵仔也拄著房宮"
+    3:
+      POJ: "lí iōng síng io̍h chiah hó iōng"
+      original: "汝用省藥即好用"
+      modify01: "汝用省藥才好用"
+    4:
+      POJ: "chia̍h lo̍h tòng bô kúi hun chhing"
+      original: "食落棟無幾分鐘"
+      modify01: "食落棟無幾分鐘"
+  126:
+    unkha: ai
+    1:
+      POJ: "thiⁿ sò͘ bô teh thang pâi kái"
+      original: "天數無塊通排解"
+      modify01: "天數無咧通排解"
+    2:
+      POJ: "chiah ê páu tuì Tâi-oân lâi"
+      original: "即兮走對台灣來"
+      modify01: "才的走對台灣來"
+    3:
+      POJ: "Mī-á Gōng-thâu i kau tāi"
+      original: "麵仔戇頭伊交代"
+      modify01: "麵仔戇頭伊交代"
+    4:
+      POJ: "bián iōng koaⁿ-chhâ kā i thâi"
+      original: "免用棺柴共伊抬"
+      modify01: "免用棺柴共伊抬"
+  127:
+    unkha: ai
+    1:
+      POJ: "sin si tàn lo̍h kó͘-chíⁿ lāi"
+      original: "身屍旦落古井內"
+      modify01: "身屍旦落古井內"
+    2:
+      POJ: "iōng chhú pān hoat bô lâng chai"
+      original: "用此辦法無人知"
+      modify01: "用此辦法無人知"
+    3:
+      POJ: "tàn lo̍h kó͘-chíⁿ khah tōa kái"
+      original: "旦落古井恰大概"
+      modify01: "旦落古井較大概"
+    4:
+      POJ: "koh chài iōng thô͘ kā i tâi"
+      original: "閣再用塗共伊埋"
+      modify01: "閣再用塗共伊埋"
+  128:
+    unkha: o
+    1:
+      POJ: "Chiu Sêng sim-koaⁿ chièng kán chò"
+      original: "周成心肝正敢做"
+      modify01: "周成心肝正敢做"
+    2:
+      POJ: "kè i chò bó͘ iā beh soe"
+      original: "嫁伊做某亦卜衰"
+      modify01: "嫁伊做某亦欲衰"
+    3:
+      POJ: "in bó͘ chho͘ lâi chiah kàu teh"
+      original: "因某初來即到塊"
+      modify01: "因某初來才到咧"
+    4:
+      POJ: "chôan bô siūⁿ tio̍h chá tng chho͘"
+      original: "全無想着早當初"
+      modify01: "全無想着早當初"
+  129:
+    unkha: ang
+    1:
+      POJ: "Gōng-thâu kó͘-chíⁿ tūn siang siang"
+      original: "戇頭古井沌双双"
+      modify01: "戇頭古井沌雙雙"
+    2:
+      POJ: "tíng thâu koh iōng tōa tsio̍h-pang"
+      original: "頂頭閣用大石枋"
+      modify01: "頂頭閣用大石枋"
+    3:
+      POJ: "Mī-á thiaⁿ tio̍h Sêng chún tòng"
+      original: "麵仔听着成允凍"
+      modify01: "麵仔聽着成允凍"
+    4:
+      POJ: "chīn chiong Gōng-thâu lí chi̍t lâng"
+      original: "尽忠戇頭汝一人"
+      modify01: "尽忠戇頭汝一人"
+  130:
+    unkha: ang
+    1:
+      POJ: "peh Ge̍h cha̍p saⁿ Ge̍h chin kng"
+      original: "八月十三月眞光"
+      modify01: "八月十三月眞光"
+    2:
+      POJ: "chi̍u sng chiú-chhài chāi thiahⁿ-tn̂g"
+      original: "就拴酒菜在廳堂"
+      modify01: "就拴酒菜在廳堂"
+    3:
+      POJ: "Sêng á hoaⁿ hí kim ū iong"
+      original: "成仔歡喜今有央"
+      modify01: "成仔歡喜今有央"
+    4:
+      POJ: "hō͘ lán thang hó kú tn̂g tn̂g"
+      original: "乎咱通好久長長"
+      modify01: "予咱通好久長長"
+  131:
+    unkha: o
+    1:
+      POJ: "Gōng-thâu sim pak ê sin-lô"
+      original: "戇頭心腹兮薪勞"
+      modify01: "戇頭心腹的辛勞"
+    2:
+      POJ: "Mī-á hiān sióng pah lī goân"
+      original: "麵仔現賞百二元"
+      modify01: "麵仔現賞百二元"
+    3:
+      POJ: "chit huan hō͘ lí chin chiào kò͘"
+      original: "只番乎汝眞照顧"
+      modify01: "只番予汝眞照顧"
+    4:
+      POJ: "m̄ thang tuì lâng ōe loān ho"
+      original: "不通對人話亂呼"
+      modify01: "不通對人話亂呼"
+  132:
+    unkha: ai
+    1:
+      POJ: "uī tio̍h chit châng to teh hāi"
+      original: "為着這層都塊害"
+      modify01: "為着這層都咧害"
+    2:
+      POJ: "kán ū chhia to thang góa khai"
+      original: "簡有靴多通我開"
+      modify01: "簡有靴多通我開"
+    3:
+      POJ: "Chiu Sêng mā i ōe tōa kái"
+      original: "周成罵伊話大概"
+      modify01: "周成罵伊話大概"
+    4:
+      POJ: "Mī-á sió-chiú phóng kèng lâi"
+      original: "麵仔燒酒捧敬來"
+      modify01: "麵仔燒酒捧敬來"
+  133:
+    unkha: au
+    1:
+      POJ: "Chiu Sêng Mī-á mā Gōng-thâu"
+      original: "周成麵仔罵戇頭"
+      modify01: "周成麵仔罵戇頭"
+    2:
+      POJ: "loān kóng o-a tio̍h teh hāu"
+      original: "亂廣烏鴉著塊哮"
+      modify01: "亂講烏鴉著咧哮"
+    3:
+      POJ: "siūⁿ tio̍h chin chièng pháiⁿ chái thâu"
+      original: "想着眞正呆彩頭"
+      modify01: "想着眞正歹彩頭"
+    4:
+      POJ: "Chiu Sêng chia̍h chiú kòng phòa-au"
+      original: "周成食酒貢破甌"
+      modify01: "周成食酒貢破甌"
+  134:
+    unkha: ai
+    1:
+      POJ: "m̄ bián chhiⁿ gî pháiⁿ thâu chái"
+      original: "不免青疑呆頭彩"
+      modify01: "不免青疑歹頭彩"
+    2:
+      POJ: "sió-chiú koh hōaⁿ chi̍t kan lâi"
+      original: "燒酒閣扞一矸來"
+      modify01: "燒酒閣扞一矸來"
+    3:
+      POJ: "bián kóng Chiu Sêng chit châng tāi"
+      original: "免廣周成只層代"
+      modify01: "免講周成只層代"
+    4:
+      POJ: "sing soeh Ge̍h-lí hō͘ lín chai"
+      original: "先說月裡乎恁知"
+      modify01: "先說月裡予恁知"
+  135:
+    unkha: o
+    1:
+      POJ: "oan-chhiû ài beh kán kín pò"
+      original: "冤仇愛卜赶緊報"
+      modify01: "冤仇愛欲赶緊報"
+    2:
+      POJ: "lîng hûn chi̍u khì kiàn iâm-lô"
+      original: "靈魂就去見閻羅"
+      modify01: "靈魂就去見閻羅"
+    3:
+      POJ: "kuī chāi bīn chêng teh khòng-kò"
+      original: "跪在面前塊控告"
+      modify01: "跪在面前咧控告"
+    4:
+      POJ: "kò in tiong-hu chêng hūn bô"
+      original: "告因丈夫情份無"
+      modify01: "告因丈夫情份無"
+  136:
+    unkha: ai
+    1:
+      POJ: "Chiu Sêng sī góa chhin ang sè"
+      original: "周成是我親尫婿"
+      modify01: "周成是我親尫婿"
+    2:
+      POJ: "pha chhi lî kiáⁿ Tâi-oân lâi"
+      original: "拋妻離子台灣來"
+      modify01: "拋妻離囝台灣來"
+    3:
+      POJ: "saⁿ lâng kā mô͘ chiong góa hāi"
+      original: "三人共謀將我害"
+      modify01: "三人共謀將我害"
+    4:
+      POJ: "soeh hō͘ iâm kun i tit chai"
+      original: "說乎閻君伊得知"
+      modify01: "說予閻君伊得知"
+  137:
+    unkha: ian
+    1:
+      POJ: "ang-bó͘ chò tui cha̍p chi̍t nî"
+      original: "尫某做堆十一年"
+      modify01: "尫某做堆十一年"
+    2:
+      POJ: "sió-kiáⁿ lī hōe i chhin-seⁿ"
+      original: "小子二歲伊親生"
+      modify01: "小囝二歲伊親生"
+    3:
+      POJ: "sin si kā góa tuī lo̍h chíⁿ"
+      original: "身屍共我墜落井"
+      modify01: "身屍共我墜落井"
+    4:
+      POJ: "thiaⁿ tio̍h sim-koaⁿ ê bán mih"
+      original: "听着心肝兮挽乜"
+      modify01: "聽着心肝的挽乜"
+  138:
+    unkha: un
+    1:
+      POJ: "iâm kun chiah sî chhai phàn chún"
+      original: "閻君則時裁判準"
+      modify01: "閻君則時裁判準"
+    2:
+      POJ: "kán kín chi̍u tiàu iā-iû-sûn"
+      original: "赶緊就吊夜遊巡"
+      modify01: "赶緊就吊夜遊巡"
+    3:
+      POJ: "tōa tám Chiu Sêng chin khó hūn"
+      original: "大膽周成眞可恨"
+      modify01: "大膽周成眞可恨"
+    4:
+      POJ: "lí tòa Ge̍h-lí ê oan hûn"
+      original: "汝帶月裡兮冤魂"
+      modify01: "汝帶月裡的冤魂"
+  139:
+    unkha: in
+    1:
+      POJ: "lēng lí kîn suî i āu bīn"
+      original: "令汝根隨伊後面"
+      modify01: "令汝根隨伊後面"
+    2:
+      POJ: "kiaⁿ liáu Chiu ka ê mn̄g-sîn"
+      original: "驚了周家兮門神"
+      modify01: "驚了周家的門神"
+    3:
+      POJ: "nā bô mn̄g hō͘ nān tit chìn"
+      original: "那無門戶難得進"
+      modify01: "那無門戶難得進"
+    4:
+      POJ: "chhōa i lîng hûn khì hô͘-sin"
+      original: "娶伊靈魂去扶身"
+      modify01: "娶伊靈魂去扶身"
+  140:
+    unkha: ia
+    1:
+      POJ: "Ge̍h-lí thiaⁿ tio̍h soeh kám siā"
+      original: "月裡听着說感謝"
+      modify01: "月裡聽着說感謝"
+    2:
+      POJ: "kán kín bài khòe iâm kun iâ"
+      original: "赶緊拜過閻君爺"
+      modify01: "赶緊拜過閻君爺"
+    3:
+      POJ: "kuí-chhe kîn suî chāi āu piah"
+      original: "鬼叉根隨在後壁"
+      modify01: "鬼叉根隨在後壁"
+    4:
+      POJ: "saⁿ ê chhiû lâng chóng kāi lia̍h"
+      original: "三个仇人總皆掠"
+      modify01: "三个仇人總皆掠"
+  141:
+    unkha: ui
+    1:
+      POJ: "siūⁿ tio̍h sim-koaⁿ chhoán tōa khuì"
+      original: "想着心肝喘大愧"
+      modify01: "想着心肝喘大氣"
+    2:
+      POJ: "chi̍t tō im hûn bô só͘ kui"
+      original: "一道陰魂無所歸"
+      modify01: "一道陰魂無所規"
+    3:
+      POJ: "bâng bâng liáu liáu lâi kàu uī"
+      original: "忙忙了了來到位"
+      modify01: "忙忙了了來到位"
+    4:
+      POJ: "mn̄g-sîn kiò góa tio̍h siám khai"
+      original: "門神叫我着閃開"
+      modify01: "門神叫我着閃開"
+  142:
+    unkha: ang
+    1:
+      POJ: "mn̄g-sîn hō͘ uī teh chó tòng"
+      original: "門神戶位塊阻棟"
+      modify01: "門神戶位咧阻棟"
+    2:
+      POJ: "góa ê lîng hûn sim bâng bâng"
+      original: "我兮靈魂心忙忙"
+      modify01: "我的靈魂心忙忙"
+    3:
+      POJ: "kuí-chhe hiah khì kā i kóng"
+      original: "鬼叉瓦去共伊廣"
+      modify01: "鬼叉瓦去共伊講"
+    4:
+      POJ: "beh lia̍h saⁿ lâng kau iâm-ông"
+      original: "卜掠三人交閻王"
+      modify01: "欲掠三人交閻王"
+  143:
+    unkha: i
+    1:
+      POJ: "thiaⁿ tio̍h kuí-chhe teh kóng khí"
+      original: "听着鬼叉塊廣起"
+      modify01: "聽着鬼叉咧講起"
+    2:
+      POJ: "chai iáⁿ im-si ū chún i"
+      original: "知影陰司有準伊"
+      modify01: "知影陰司有準伊"
+    3:
+      POJ: "mn̄g-sîn m̄ kán koh chó chí"
+      original: "門神不敢閣阻止"
+      modify01: "門神不敢閣阻止"
+    4:
+      POJ: "in ē sí ji̍t kim kàu sî"
+      original: "因下死日今到時"
+      modify01: "因下死日今到時"
+  144:
+    unkha: iu
+    1:
+      POJ: "ji̍p lāi khòaⁿ in teh chia̍h chiú"
+      original: "入內看因塊食酒"
+      modify01: "入內看因咧食酒"
+    2:
+      POJ: "mn̄g-sîn bô tòng chin chū chū"
+      original: "門神無棟眞自由"
+      modify01: "門神無棟眞自由"
+    3:
+      POJ: "chia̍h kàu kim ji̍t ê hōe-siū"
+      original: "食到今日兮歲壽"
+      modify01: "食到今日的歲壽"
+    4:
+      POJ: "oan hûn hô͘-sin beh pò chhiû"
+      original: "冤魂扶身卜報仇"
+      modify01: "冤魂扶身欲報仇"
+  145:
+    unkha: in
+    1:
+      POJ: "Chiu Sêng khòaⁿ tio̍h in bó͘ bīn"
+      original: "周成看着因某面"
+      modify01: "周成看着因某面"
+    2:
+      POJ: "Gōng-thâu sió-chiú kò͘ teh ím"
+      original: "戇頭燒酒故塊飲"
+      modify01: "戇頭燒酒故咧飲"
+    3:
+      POJ: "Ge̍h-lí ba̍k chiu chhiⁿ kín kín"
+      original: "月裡目啁青瑾瑾"
+      modify01: "月裡目啁青瑾瑾"
+    4:
+      POJ: "kiâⁿ hiah oan hûn chi̍u tâu sin"
+      original: "行瓦冤魂就投身"
+      modify01: "行瓦冤魂就投身"
+  146:
+    unkha: ai
+    1:
+      POJ: "tâu sin Chiu Sêng in ang sè"
+      original: "投身周成因尫婿"
+      modify01: "投身周成因尫婿"
+    2:
+      POJ: "ke tī chhui phoi ti̍t ti̍t sai"
+      original: "加治嘴胚直直獅"
+      modify01: "加佇嘴胚直直獅"
+    3:
+      POJ: "Mī-á lí kán chiong gún hāi"
+      original: "麵仔汝敢將阮害"
+      modify01: "麵仔汝敢將阮害"
+    4:
+      POJ: "tio̍h lâi tuì lí tāi sing thâi"
+      original: "着來對汝代先刣"
+      modify01: "着來對汝代先刣"
+  147:
+    unkha: o
+    1:
+      POJ: "Mī-á khòaⁿ tio̍h tōa hân-nó͘"
+      original: "麵仔看着大煩惱"
+      modify01: "麵仔看着大煩惱"
+    2:
+      POJ: "sī teh saⁿ peh iā sī bô"
+      original: "是塊三八野是無"
+      modify01: "是咧三八野是無"
+    3:
+      POJ: "tú chiah ím chiú to hó hó"
+      original: "拄者飲酒都好好"
+      modify01: "拄者飲酒都好好"
+    4:
+      POJ: "chiah sî ba̍k chiu châu páiⁿ lô"
+      original: "即時目啁巢反羅"
+      modify01: "才時目啁巢反羅"
+  148:
+    unkha: o
+    1:
+      POJ: "Chiu Sêng tōa siaⁿ kàn kah só"
+      original: "周成大聲諫甲燥"
+      modify01: "周成大聲諫佮燥"
+    2:
+      POJ: "chàu kha khì gia̍h chhiet-hî-to"
+      original: "灶脚去夯切魚刀"
+      modify01: "灶脚去夯切魚刀"
+    3:
+      POJ: "lí kán hāi sí Chiu Sêng só"
+      original: "汝敢害死周成嫂"
+      modify01: "汝敢害死周成嫂"
+    4:
+      POJ: "seⁿ miā kàu chiah hō͘ lí bô"
+      original: "生命到者乎汝無"
+      modify01: "生命到者予汝無"
+  149:
+    unkha: i
+    1:
+      POJ: "lí teh chiú chuì iā m̄ sī"
+      original: "汝塊酒醉野不是"
+      modify01: "汝咧酒醉野不是"
+    2:
+      POJ: "chièng si̍t hî-to gia̍h chi̍t chi"
+      original: "正實魚刀夯一枝"
+      modify01: "正實魚刀夯一枝"
+    3:
+      POJ: "lâng gún iā bô síng tāi chì"
+      original: "人阮也無省代志"
+      modify01: "人阮也無省代志"
+    4:
+      POJ: "lín bó͘ m̄ sī góa hāi i"
+      original: "恁某不是我害伊"
+      modify01: "恁某不是我害伊"
+  150:
+    unkha: ang
+    1:
+      POJ: "khì láu Mī-á ê thâu-chang"
+      original: "去扭麵仔兮頭鬃"
+      modify01: "去扭麵仔的頭鬃"
+    2:
+      POJ: "Mī-á tio̍h kiaⁿ hoah-kiù lâng"
+      original: "麵仔着驚吪救人"
+      modify01: "麵仔着驚吪救人"
+    3:
+      POJ: "oan hûn tâu sin ui hêng tāng"
+      original: "冤魂投身威形重"
+      modify01: "冤魂投身威形重"
+    4:
+      POJ: "Gōng-thâu kiaⁿ kah páu bô khang"
+      original: "戇頭驚甲走無空"
+      modify01: "戇頭驚甲走無空"
+  151:
+    unkha: o
+    1:
+      POJ: "lí sī góa ê chhin ang pô"
+      original: "汝是我兮親尫婆"
+      modify01: "汝是我的親尫婆"
+    2:
+      POJ: "nā thang kún-chhiò gia̍h peh to"
+      original: "那通滾笑夯白刀"
+      modify01: "那通滾笑夯白刀"
+    3:
+      POJ: "to tūn am kún chám bē lo̍h"
+      original: "刀燉庵滾斬袂落"
+      modify01: "刀燉喉管斬袂落"
+    4:
+      POJ: "koh chài chi̍t ē thàu sim chāi"
+      original: "閣再一下透心皂"
+      modify01: "閣再一下透心皂"
+  152:
+    unkha: ui
+    1:
+      POJ: "chhiān lâng chia̍h góa chin kàu tsuí"
+      original: "賤人食我眞到水"
+      modify01: "賤人食我眞到水"
+    2:
+      POJ: "oan-chhiû mān pò sim bē khai"
+      original: "冤仇慢報心袂開"
+      modify01: "冤仇慢報心袂開"
+    3:
+      POJ: "kim ji̍t beh hō͘ lí chò-kuí"
+      original: "今日卜乎汝做鬼"
+      modify01: "今日欲予汝做鬼"
+    4:
+      POJ: "to tuì am kún it ti̍t chhui"
+      original: "刀對庵滾乙直錐"
+      modify01: "刀對喉管乙直錐"
+  153:
+    unkha: ai
+    1:
+      POJ: "Gōng-thâu sim-koaⁿ siāng kài pháiⁿ"
+      original: "戇頭心肝上介呆"
+      modify01: "戇頭心肝上介歹"
+    2:
+      POJ: "chhiû lâng ta̍k ê to beh thâi"
+      original: "仇人逐个都卜刣"
+      modify01: "仇人逐个都欲刣"
+    3:
+      POJ: "saⁿ lâng kā mô͘ chiong góa hāi"
+      original: "三人共謀將我害"
+      modify01: "三人共謀將我害"
+    4:
+      POJ: "hâng-kông chhōe tuì chàu kha lâi"
+      original: "房宮尋對灶脚來"
+      modify01: "房宮尋對灶脚來"
+  154:
+    unkha: ai
+    1:
+      POJ: "khòaⁿ i bī tio̍h chàu khang lāi"
+      original: "看伊米著灶空內"
+      modify01: "看伊米著灶空內"
+    2:
+      POJ: "kiò kah chhut siaⁿ chiah ê chai"
+      original: "叫甲出聲即兮知"
+      modify01: "叫甲出聲才的知"
+    3:
+      POJ: "thâu-ke góa sī síng mih tāi"
+      original: "頭家我是省乜代"
+      modify01: "頭家我是省乜代"
+    4:
+      POJ: "chóng bô sin-lô iā beh thâi"
+      original: "總無薪勞也卜刣"
+      modify01: "總無辛勞也欲刣"
+  155:
+    unkha: o
+    1:
+      POJ: "thâu-ke sit chhiú thâi sí bó͘"
+      original: "頭家失手刣死某"
+      modify01: "頭家失手刣死某"
+    2:
+      POJ: "chái iūⁿ iā beh thâi sin-lô"
+      original: "宰樣也卜刣薪勞"
+      modify01: "宰樣也欲刣辛勞"
+    3:
+      POJ: "lâng kóng chiú chuì sim tiāⁿ pō͘"
+      original: "人廣酒醉心定步"
+      modify01: "人講酒醉心定步"
+    4:
+      POJ: "lūn chin lí sī chin hô tô͘"
+      original: "論眞汝是眞何途"
+      modify01: "論眞汝是眞糊塗"
+  156:
+    unkha: iang
+    1:
+      POJ: "lí kóng bô chò àn chóaⁿ iūⁿ"
+      original: "汝廣無做按盞樣"
+      modify01: "汝講無做按盞樣"
+    2:
+      POJ: "bûn-pîn tòa lâi chiah tōa tiuⁿ"
+      original: "文憑帶來者大張"
+      modify01: "文憑帶來者大張"
+    3:
+      POJ: "lí kah chheng-seⁿ sio chhin chhiūⁿ"
+      original: "汝甲精生相親像"
+      modify01: "汝佮精生相親像"
+    4:
+      POJ: "chiah kán hāi lín thâu-ke-niû"
+      original: "即敢害恁頭家娘"
+      modify01: "才敢害恁頭家娘"
+  157:
+    unkha: iang
+    1:
+      POJ: "chia̍h lâng sin-lô siāng pháiⁿ miā"
+      original: "食人薪勞上呆命"
+      modify01: "食人辛勞上歹命"
+    2:
+      POJ: "kiò lán khì sí mā tio̍h kiâⁿ"
+      original: "叫咱去死嗎着行"
+      modify01: "叫咱去死嗎着行"
+    3:
+      POJ: "thâu-ke lí iā só͘ chai iáⁿ"
+      original: "頭家汝也所知影"
+      modify01: "頭家汝也所知影"
+    4:
+      POJ: "m̄ bián hoah kah chiah tōa siaⁿ"
+      original: "不免吪甲即大聲"
+      modify01: "不免吪甲才大聲"
+  158:
+    unkha: eng
+    1:
+      POJ: "kán chò chit khóan pháiⁿ sim hāng"
+      original: "敢做這欵歹心倖"
+      modify01: "敢做這欵歹心倖"
+    2:
+      POJ: "nô͘-tsâi khi chú chin ho̍k-hêng"
+      original: "奴才欺主眞鵠形"
+      modify01: "奴才欺主眞鵠形"
+    3:
+      POJ: "kim ji̍t eng kāi tio̍h pò-èng"
+      original: "今日英皆着報應"
+      modify01: "今日應該着報應"
+    4:
+      POJ: "thih lâng lâi kóng to bô chêng"
+      original: "鐵人來廣都無情"
+      modify01: "鐵人來講都無情"
+  159:
+    unkha: au
+    1:
+      POJ: "chia̍t chia̍t kúi kù kóng liáu āu"
+      original: "捷捷幾句廣了後"
+      modify01: "捷捷幾句講了後"
+    2:
+      POJ: "chit khóan to̍k thâng m̄ thang liû"
+      original: "這欵毒虫不通留"
+      modify01: "這欵毒蟲不通留"
+    3:
+      POJ: "hó tám kah lín thâu-ke tàu"
+      original: "好膽甲恁頭家鬪"
+      modify01: "好膽甲恁頭家鬪"
+    4:
+      POJ: "chi̍t tiāⁿ beh chám lí ê thâu"
+      original: "一定卜斬汝个頭"
+      modify01: "一定欲斬汝个頭"
+  160:
+    unkha: o
+    1:
+      POJ: "sing tuì pak tō͘ chu chi̍t to"
+      original: "先對腹肚株一刀"
+      modify01: "先對腹肚刺一刀"
+    2:
+      POJ: "koh chài chi̍t ē thàu chi̍t chāi"
+      original: "閣再一下透一皂"
+      modify01: "閣再一下透一皂"
+    3:
+      POJ: "kim ji̍t oan-chhiû to ū pò"
+      original: "今日冤仇都有報"
+      modify01: "今日冤仇都有報"
+    4:
+      POJ: "chám chhó toān kîn lóng chóng bô"
+      original: "斬草斷根朗總無"
+      modify01: "斬草斷根朗總無"
+  161:
+    unkha: iau
+    1:
+      POJ: "Gōng-thâu okh nô͘ thâi sí liáu"
+      original: "戇頭惡奴刣死了"
+      modify01: "戇頭惡奴刣死了"
+    2:
+      POJ: "m̄ goān hî-to gia̍h tiâu tiâu"
+      original: "不願魚刀夯條條"
+      modify01: "不願魚刀夯條條"
+    3:
+      POJ: "khǹg lín sè siāng tio̍h ê hiáu"
+      original: "勸恁世上着兮曉"
+      modify01: "勸恁世上着的曉"
+    4:
+      POJ: "bó͘ kiáⁿ lī jī m̄ thang hiau"
+      original: "某子二字不通僥"
+      modify01: "某囝二字不通僥"
+  162:
+    unkha: ang
+    1:
+      POJ: "Chiu góa tio̍h sī góa pún lâng"
+      original: "周我着是我本人"
+      modify01: "周我着是我本人"
+    2:
+      POJ: "chiào góa chit khóan sī m̄ thang"
+      original: "照我這欵是不通"
+      modify01: "照我這欵是不通"
+    3:
+      POJ: "bó͘ kiáⁿ chhia hó lâi kā pàng"
+      original: "某子靴好來共放"
+      modify01: "某囝靴好來共放"
+    4:
+      POJ: "chhōa i uī chhi cha̍p chi̍t tang"
+      original: "娶伊為妻十一冬"
+      modify01: "娶伊為妻十一冬"
+  163:
+    unkha: in
+    1:
+      POJ: "gún bó͘ oan hûn lâi hô͘-sin"
+      original: "阮某冤魂來扶身"
+      modify01: "阮某冤魂來扶身"
+    2:
+      POJ: "chū kī chhiet-pak khǹg sè lâng"
+      original: "自己切腹勸世人"
+      modify01: "自己切腹勸世人"
+    3:
+      POJ: "hiān sî pò-èng tng chi̍t bīn"
+      original: "現時報應當一面"
+      modify01: "現時報應當一面"
+    4:
+      POJ: "ngiâ sin khì kū bián hong sîn"
+      original: "迎新棄舊免風神"
+      modify01: "迎新棄舊免風神"
+  164:
+    unkha: eng
+    1:
+      POJ: "lâng siang kan hiông bô lō͘ iōng"
+      original: "人箱奸雄無路用"
+      modify01: "人箱奸雄無路用"
+    2:
+      POJ: "ang-bó͘ tio̍h khah sio goān chêng"
+      original: "尫某着恰相願情"
+      modify01: "尫某着較相願情"
+    3:
+      POJ: "bô chûn thiⁿ-liông khuài pò-èng"
+      original: "無存天良快報應"
+      modify01: "無存天良快報應"
+    4:
+      POJ: "m̄ thang chhin chhiūⁿ góa Chiu Sêng"
+      original: "不通親像我周成"
+      modify01: "不通親像我周成"
+  165:
+    unkha: oa
+    1:
+      POJ: "lín sī m̄ thang chhin chhiūⁿ góa"
+      original: "恁是不通親像我"
+      modify01: "恁是不通親像我"
+    2:
+      POJ: "bó͘ kiáⁿ kā lán tàu thoa-bôa"
+      original: "某子共咱鬪拖磨"
+      modify01: "某囝共咱鬪拖磨"
+    3:
+      POJ: "ngiâ sin khì kū koh chài chhōa"
+      original: "迎新棄舊閣再娶"
+      modify01: "迎新棄舊閣再娶"
+    4:
+      POJ: "kàu chiah pò-èng bián siang khoa"
+      original: "到者報應免箱誇"
+      modify01: "到者報應免箱誇"
+  166:
+    unkha: iu
+    1:
+      POJ: "sè-kan bô thang tòa éng kú"
+      original: "世間無通帶永久"
+      modify01: "世間無通帶永久"
+    2:
+      POJ: "gún bó͘ beh chhōe góa pò chhiû"
+      original: "阮某卜尋我報仇"
+      modify01: "阮某欲尋我報仇"
+    3:
+      POJ: "choat tuì m̄ hō͘ góa iàu kiû"
+      original: "絕對不乎我要求"
+      modify01: "絕對不予我要求"
+    4:
+      POJ: "kiò góa miā tio̍h chū kī siu"
+      original: "叫我命着自己收"
+      modify01: "叫我命着自己收"
+  167:
+    unkha: an
+    1:
+      POJ: "siū lâng so-sú bián oan thàn"
+      original: "受人梭使免怨嘆"
+      modify01: "受人梭使免怨嘆"
+    2:
+      POJ: "chîⁿ bô lī ê pao bē chûn"
+      original: "錢無二个拔袂陳"
+      modify01: "錢無二个拔袂響"
+    3:
+      POJ: "chai khòe pit kái kim khah mān"
+      original: "知過必改今恰慢"
+      modify01: "知過必改今較慢"
+    4:
+      POJ: "khòaⁿ phòa m̄ thang tòa sè-kan"
+      original: "看破不通帶世間"
+      modify01: "看破不通帶世間"
+  168:
+    unkha: oan
+    1:
+      POJ: "gún bó͘ sí khì chin m̄ goān"
+      original: "阮某死去眞不願"
+      modify01: "阮某死去眞不願"
+    2:
+      POJ: "kiâng peh beh chhōe góa pò oan"
+      original: "強迫卜找我報冤"
+      modify01: "強迫欲找我報冤"
+    3:
+      POJ: "sè-kan bô thang tòa éng-oán"
+      original: "世間無通帶永遠"
+      modify01: "世間無通帶永遠"
+    4:
+      POJ: "liû kúi kù ōe hāng liû-thoân"
+      original: "留幾句話奉流傳"
+      modify01: "留幾句話予流傳"
+  169:
+    unkha: u
+    1:
+      POJ: "koh kóng iā sī chīn chit kù"
+      original: "閣廣也是尽只句"
+      modify01: "閣講也是尽只句"
+    2:
+      POJ: "oan hûn tâu chāi góa sin su"
+      original: "冤魂投在我身軀"
+      modify01: "冤魂投在我身軀"
+    3:
+      POJ: "m̄ khén hō͘ góa chhiān siang kú"
+      original: "不肯乎我踐箱久"
+      modify01: "不肯予我踐箱久"
+    4:
+      POJ: "chi̍u chiong pak tō͘ kāi tī chu"
+      original: "就將腹肚皆治株"
+      modify01: "就將腹肚皆佇株"
+  170:
+    unkha: o
+    1:
+      POJ: "pak tō͘ liân chu saⁿ sì to"
+      original: "腹肚連株三四刀"
+      modify01: "腹肚連株三四刀"
+    2:
+      POJ: "chhit-khóng lâu-hoeh miā chiah bô"
+      original: "七孔流血命即無"
+      modify01: "七孔流血命才無"
+    3:
+      POJ: "sin si uá teh m̄ goān tó"
+      original: "身屍倚塊不願倒"
+      modify01: "身屍倚咧不願倒"
+    4:
+      POJ: "Ông Kîn m̄ chāi khì chhit-thô"
+      original: "王根不在去𨑨迌"
+      modify01: "王根不在去𨑨迌"
+  171:
+    unkha: i
+    1:
+      POJ: "bián kóng Chiu Sêng uá teh sí"
+      original: "免廣周成倚塊死"
+      modify01: "免講周成倚咧死"
+    2:
+      POJ: "koa thoân sè siāng lâng chai ki"
+      original: "歌傳世上人知机"
+      modify01: "歌傳世上人知机"
+    3:
+      POJ: "sing soeh Ông Kîn in sió tī"
+      original: "先說王根因小弟"
+      modify01: "先說王根因小弟"
+    4:
+      POJ: "lâi tio̍h Báng-kah liân-hoa-chîⁿ"
+      original: "來著艋舺蓮花池"
+      modify01: "來著艋舺蓮花池"
+  172:
+    unkha: iang
+    1:
+      POJ: "Ông Kîn Báng-kah lâi hāng chhiáⁿ"
+      original: "王根艋舺來奉請"
+      modify01: "王根艋舺來予請"
+    2:
+      POJ: "chhut lâi bô chāi Tōa-tiū-tiâⁿ"
+      original: "出來無在大稻埕"
+      modify01: "出來無在大稻埕"
+    3:
+      POJ: "chit sū chiah ē m̄ chai iáⁿ"
+      original: "這事即下不知影"
+      modify01: "這事才下不知影"
+    4:
+      POJ: "ji̍p mn̄g khòaⁿ kiàn tio̍h chi̍t kiaⁿ"
+      original: "入門看見着一驚"
+      modify01: "入門看見着一驚"
+  173:
+    unkha: a
+    1:
+      POJ: "Ông Kîn hāng chhiáⁿ khì Báng-kah"
+      original: "王根奉請去艋舺"
+      modify01: "王根予請去艋舺"
+    2:
+      POJ: "chiú chia̍h bâng bâng chhui chin ta"
+      original: "酒食芒芒嘴眞乾"
+      modify01: "酒食芒芒嘴眞乾"
+    3:
+      POJ: "kán ē chit khóan chiah kî khá"
+      original: "簡下只欵即奇巧"
+      modify01: "簡下只欵才奇巧"
+    4:
+      POJ: "lī ê sí lâng tio̍h thô͘ kha"
+      original: "二个死人著塗脚"
+      modify01: "二个死人著塗腳"
+  174:
+    unkha: ang
+    1:
+      POJ: "góa khì Báng-kah bô kúi kang"
+      original: "我去艋舺無几工"
+      modify01: "我去艋舺無几工"
+    2:
+      POJ: "tńg lâi tiàm lāi thâi sí lâng"
+      original: "返來店內刣死人"
+      modify01: "返來店內刣死人"
+    3:
+      POJ: "chit khóan bô teh thang lia̍h chang"
+      original: "這欵無塊通掠鬃"
+      modify01: "這欵無咧通掠鬃"
+    4:
+      POJ: "kán kín koh khì āu-bóe-pâng"
+      original: "赶緊閣去後尾房"
+      modify01: "赶緊閣去後尾房"
+  175:
+    unkha: o
+    1:
+      POJ: "ji̍p lâi chhōe bô in hiaⁿ só"
+      original: "入來尋無因兄嫂"
+      modify01: "入來尋無因兄嫂"
+    2:
+      POJ: "Chiu Sêng m̄ chai páu khì lâ"
+      original: "周成不知走去灱"
+      modify01: "周成不知走去灱"
+    3:
+      POJ: "kiáⁿ á tòa tī bîn-chhông tó"
+      original: "囝仔帶治眠床倒"
+      modify01: "囝仔帶佇眠床倒"
+    4:
+      POJ: "thô͘ kha chi̍t chi chiam-bóe-to"
+      original: "塗脚一枝尖尾刀"
+      modify01: "塗腳一枝尖尾刀"
+  176:
+    unkha: i
+    1:
+      POJ: "Gōng-thâu Mī-á lóng thâi sí"
+      original: "戇頭麵仔朗刣死"
+      modify01: "戇頭麵仔朗刣死"
+    2:
+      POJ: "m̄ chai síng lâng thâi sí i"
+      original: "不知省人刣死伊"
+      modify01: "不知省人刣死伊"
+    3:
+      POJ: "chhōe bô Chiu Sêng kah Ge̍h-lí"
+      original: "找無周成甲月裡"
+      modify01: "找無周成佮月裡"
+    4:
+      POJ: "khòaⁿ kiàn thô͘ kha to chi̍t chi"
+      original: "看見塗脚刀一枝"
+      modify01: "看見塗腳刀一枝"
+  177:
+    unkha: iang
+    1:
+      POJ: "Gōng-thâu Mī-á thang bô miā"
+      original: "戇頭麵仔通無命"
+      modify01: "戇頭麵仔通無命"
+    2:
+      POJ: "oat thâu chi̍t khòaⁿ iā khah kiaⁿ"
+      original: "越頭一看野恰驚"
+      modify01: "越頭一看野較驚"
+    3:
+      POJ: "kán sī pháiⁿ lâng bô khó͘ tiāⁿ"
+      original: "敢是呆人無苦定"
+      modify01: "敢是歹人無苦定"
+    4:
+      POJ: "thau lâi àm sat gún tōa hiaⁿ"
+      original: "偷來暗殺阮大兄"
+      modify01: "偷來暗殺阮大兄"
+  178:
+    unkha: i
+    1:
+      POJ: "Chiu Sêng ko ko hāng thâi sí"
+      original: "周成哥哥奉刣死"
+      modify01: "周成哥哥予刣死"
+    2:
+      POJ: "koh uá tiâu tiâu chin chièng kî"
+      original: "閣倚條條眞正奇"
+      modify01: "閣倚條條眞正奇"
+    3:
+      POJ: "khòaⁿ tio̍h thô͘ kha chi̍t tiuⁿ jī"
+      original: "看着塗脚一張字"
+      modify01: "看着塗腳一張字"
+    4:
+      POJ: "pit chiah bô chha kah pòaⁿ si"
+      original: "筆則無差甲半糸"
+      modify01: "筆則無差甲半糸"
+  179:
+    unkha: iu
+    1:
+      POJ: "chhiông thâu kāi khòaⁿ kàu bóe chhiuh"
+      original: "從頭皆看到尾鰍"
+      modify01: "從頭皆看到尾鰍"
+    2:
+      POJ: "Mī-á tham sim ài chū chū"
+      original: "麵仔貪心愛自由"
+      modify01: "麵仔貪心愛自由"
+    3:
+      POJ: "gia̍p chán beh kau lí koán-lí"
+      original: "業產卜交汝管理"
+      modify01: "業產欲交汝管理"
+    4:
+      POJ: "kiáⁿ á tn̂g Sêng chiah hân i"
+      original: "囝仔長成即還伊"
+      modify01: "囝仔長成才還伊"
+  180:
+    unkha: iu
+    1:
+      POJ: "khòaⁿ kah chit kù chīn bóe chhiuh"
+      original: "看甲這句尽尾鰍"
+      modify01: "看甲這句尽尾鰍"
+    2:
+      POJ: "ko ko siá kā góa iàu kiû"
+      original: "哥哥寫共我要求"
+      modify01: "哥哥寫共我要求"
+    3:
+      POJ: "lī hōe kiáⁿ jî iā chin iù"
+      original: "二歲子兒野眞幼"
+      modify01: "二歲囝兒野眞幼"
+    4:
+      POJ: "tn̂g Sêng thang thoân in sèⁿ Chiu"
+      original: "長成通傳因姓周"
+      modify01: "長成通傳因姓周"
+  181:
+    unkha: au
+    1:
+      POJ: "chiong chit tiuⁿ jī kim khòaⁿ thàu"
+      original: "將這張字今看透"
+      modify01: "將這張字今看透"
+    2:
+      POJ: "siang kha kuī chāi thô͘ kha tau"
+      original: "双脚跪在塗脚兜"
+      modify01: "雙脚跪在塗腳兜"
+    3:
+      POJ: "ko ko lí siūⁿ chin bô kàu"
+      original: "哥哥汝想眞無到"
+      modify01: "哥哥汝想眞無到"
+    4:
+      POJ: "m̄ thiaⁿ góa khǹg chò khòe thâu"
+      original: "不听我勸做過頭"
+      modify01: "不聽我勸做過頭"
+  182:
+    unkha: ai
+    1:
+      POJ: "Ông Kîn kuī teh chi̍t ti̍t bài"
+      original: "王根跪塊一直拜"
+      modify01: "王根跪咧一直拜"
+    2:
+      POJ: "sió tī chhut mn̄g mān tńg lâi"
+      original: "小弟出門慢返來"
+      modify01: "小弟出門慢返來"
+    3:
+      POJ: "kim ji̍t chiah ū chit hō tāi"
+      original: "今日即有這號代"
+      modify01: "今日才有這號代"
+    4:
+      POJ: "só͘ ū tiâu-kiān góa lóng chai"
+      original: "所有條件我朗知"
+      modify01: "所有條件我朗知"
+  183:
+    unkha: i
+    1:
+      POJ: "hoat seⁿ chit khóan ê tāi chì"
+      original: "發生這欵兮代志"
+      modify01: "發生這欵的代志"
+    2:
+      POJ: "tú tio̍h m̄ hiân ê sió-î"
+      original: "拄着不賢兮小姨"
+      modify01: "拄着不賢的小姨"
+    3:
+      POJ: "kim sī bāng lí khah pó-pì"
+      original: "今是望汝恰保庇"
+      modify01: "今是望汝較保庇"
+    4:
+      POJ: "sun-á góa chiah lâi chhiâⁿ chîⁿ"
+      original: "孫仔我即來晟池"
+      modify01: "孫仔我才來晟養"
+  184:
+    unkha: o
+    1:
+      POJ: "Ông Kîn ta̍k hāng to èng hó"
+      original: "王根逐項都應好"
+      modify01: "王根逐項都應好"
+    2:
+      POJ: "tiàm lāi sîn jīn beh hoat lo̍h"
+      original: "店內承認卜伐落"
+      modify01: "店內承認欲發落"
+    3:
+      POJ: "Chiu Sêng sin si chiah goān tó"
+      original: "周成身屍即願倒"
+      modify01: "周成身屍才願倒"
+    4:
+      POJ: "kiáⁿ tōa hāu-sū chiah bē bô"
+      original: "子大後嗣即袂無"
+      modify01: "囝大後嗣才袂無"
+  185:
+    unkha: un
+    1:
+      POJ: "tiâu-kiān ta̍k hāng beh tam tng"
+      original: "條件逐項卜擔當"
+      modify01: "條件逐項欲擔當"
+    2:
+      POJ: "chia̍t chia̍t bô ài kóng siang tn̂g"
+      original: "捷捷無愛廣箱長"
+      modify01: "捷捷無愛講箱長"
+    3:
+      POJ: "song sū Ông Kîn teh phah sǹg"
+      original: "喪事王根塊打算"
+      modify01: "喪事王根咧打算"
+    4:
+      POJ: "saⁿ kū koaⁿ-chhâ pêⁿ chhut mn̄g"
+      original: "三俱棺柴平出門"
+      modify01: "三俱棺柴平出門"
+  186:
+    unkha: ang
+    1:
+      POJ: "saⁿ kū kāng sî khì an-chòng"
+      original: "三俱仝時去安葬"
+      modify01: "三俱仝時去安葬"
+    2:
+      POJ: "koa nā siang chhiān tio̍h bô thang"
+      original: "歌那箱踐着無通"
+      modify01: "歌那箱踐着無通"
+    3:
+      POJ: "sing kóng kiáⁿ á khah thò tòng"
+      original: "先廣囝仔恰套棟"
+      modify01: "先講囝仔較套棟"
+    4:
+      POJ: "chhiàⁿ lâng chhiâⁿ chîⁿ thang Sêng kong"
+      original: "倩人晟池通成功"
+      modify01: "倩人晟養通成功"
+  187:
+    unkha: i
+    1:
+      POJ: "song sū chún chò kim chiu chì"
+      original: "喪事準做今週志"
+      modify01: "喪事準做今週志"
+    2:
+      POJ: "Koa-á m̄ kán siang iân chî"
+      original: "歌仔不敢箱延遲"
+      modify01: "歌仔不敢箱延遲"
+    3:
+      POJ: "kiáⁿ á phō khì chhiàⁿ lâng sì"
+      original: "囝仔抱去倩人飼"
+      modify01: "囝仔抱去倩人飼"
+    4:
+      POJ: "Ông Kîn chīn lat teh chhiâⁿ chîⁿ"
+      original: "王根尽力塊晟池"
+      modify01: "王根尽力咧晟養"
+  188:
+    unkha: iok
+    1:
+      POJ: "kán kín khì chhiàⁿ lú-bó io"
+      original: "赶緊去倩乳母腰"
+      modify01: "赶緊去倩乳母腰"
+    2:
+      POJ: "kā i hō miâ Chiu Tāi-tsio̍h"
+      original: "共伊號名周大石"
+      modify01: "共伊號名周大石"
+    3:
+      POJ: "kiáⁿ á nā kuai thang lâng sio̍h"
+      original: "囝仔那乖通人惜"
+      modify01: "囝仔那乖通人惜"
+    4:
+      POJ: "Ông Kîn khòaⁿ i chin ū tio̍h"
+      original: "王根看伊眞有着"
+      modify01: "王根看伊眞有着"
+  189:
+    unkha: iang
+    1:
+      POJ: "tōa tsio̍h chin tit Ông Kîn thiàⁿ"
+      original: "大石眞得王根痛"
+      modify01: "大石眞得王根痛"
+    2:
+      POJ: "pē-bó chá sí koh hoān miâ"
+      original: "父母早死閣換名"
+      modify01: "父母早死閣換名"
+    3:
+      POJ: "āu lâi iā khah gâu pah-piàn"
+      original: "後來野恰肴打拼"
+      modify01: "後來野較𠢕打拼"
+    4:
+      POJ: "nâm iông chuan sī i miâ siaⁿ"
+      original: "南洋專是伊名聲"
+      modify01: "南洋專是伊名聲"
+  190:
+    unkha: eng
+    1:
+      POJ: "lâng seⁿ síng khóan bô chi̍t tiāⁿ"
+      original: "人生省欵無一定"
+      modify01: "人生省欵無一定"
+    2:
+      POJ: "tōa tsio̍h khah gâu in Chiu Sêng"
+      original: "大石恰肴因周成"
+      modify01: "大石較𠢕因周成"
+    3:
+      POJ: "chhut mn̄g hō͘ lâng chin kiong-kèng"
+      original: "出門乎人眞恭敬"
+      modify01: "出門予人眞恭敬"
+    4:
+      POJ: "pí in lāu-pē khah chiah chêng"
+      original: "比因老爸恰才情"
+      modify01: "比因老爸較才情"
+  191:
+    unkha: ang
+    1:
+      POJ: "lâng beh hoat tāt nā bîn-bāng"
+      original: "人卜發達那眠夢"
+      modify01: "人欲發達那眠夢"
+    2:
+      POJ: "tōa tsio̍h goân teh khai tê-hâng"
+      original: "大石原塊開茶行"
+      modify01: "大石原咧開茶行"
+    3:
+      POJ: "chò tī nâm iông kah Hiong-káng"
+      original: "做治南洋甲香港"
+      modify01: "做佇南洋佮香港"
+    4:
+      POJ: "Ông Kîn chin gâu khiān Sêng lâng"
+      original: "王根眞肴牽成人"
+      modify01: "王根眞𠢕牽成人"
+  192:
+    unkha: oa
+    1:
+      POJ: "āu lâi tê-hâng chò chin tōa"
+      original: "後來茶行做眞大"
+      modify01: "後來茶行做眞大"
+    2:
+      POJ: "pí in laū pē khah khòaⁿ hoa̍t"
+      original: "比因老父恰看活"
+      modify01: "比因老父較看活"
+    3:
+      POJ: "chò kah chit chām kàu chiah soah"
+      original: "做甲這鏨到者煞"
+      modify01: "做甲這鏨到者煞"
+    4:
+      POJ: "Chiu Sêng kò͘ sū ê sin koa"
+      original: "周成故事兮新歌"
+      modify01: "周成故事的新歌"
+  193:
+    unkha: ai
+    1:
+      POJ: "tōa tsio̍h khòaⁿ phòa beh chia̍h-chhài"
+      original: "大石看破卜食菜"
+      modify01: "大石看破欲食菜"
+    2:
+      POJ: "liû-thoân sè-kan hō͘ lâng chai"
+      original: "流傳世間乎人知"
+      modify01: "流傳世間予人知"
+    3:
+      POJ: "khǹg lâng tio̍h ho̍k chò hó tāi"
+      original: "勸人着學做好代"
+      modify01: "勸人着學做好代"
+    4:
+      POJ: "m̄ thang tham hoa bó͘ m̄ ài"
+      original: "不通貪花某不愛"
+      modify01: "不通貪花某不愛"
+  194:
+    unkha: e
+    1:
+      POJ: "pè hō kā lín pò siông sè"
+      original: "敝號共恁報詳細"
+      modify01: "敝號共恁報詳細"
+    2:
+      POJ: "chhióng chí sin Tuk Tiâng-an-ke"
+      original: "廠址新竹長安街"
+      modify01: "廠址新竹長安街"
+    3:
+      POJ: "koa shu sī gún ìn siāng to"
+      original: "歌書是阮印上多"
+      modify01: "歌書是阮印上多"
+    4:
+      POJ: "Tuk-lim-shu-kiat chin chíng chê"
+      original: "竹林書局眞整齊"
+      modify01: "竹林書局眞整齊"
