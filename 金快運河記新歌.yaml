@@ -526,6 +526,9 @@ lyrics:
       POJ: Góa bô tòa-tio̍h n̂g-kim pīⁿ
       original: 我無帶着黃金病
       modify01: 我無帶著黃金病
+      note:
+        - term: "n̂g-kim pīⁿ"
+          meaning: "拜金"
     4:
       POJ: Sè-kan bān-ok sī kim-chîⁿ
       original: 世間萬惡是金錢
@@ -587,7 +590,7 @@ lyrics:
   33:
     unkha: eng
     1:
-      POJ: Jîn-lūi sè-kan kúi-pah chióng
+      POJ: Jîn-lūi sè-kan kúi-pah chéng
       original: 人類世間歸百種
       modify01: 人類世間規百種
     2:
@@ -595,9 +598,12 @@ lyrics:
       original: 我愿去暗來投明
       modify01: 我願去暗來投明
     3:
-      POJ: Hiān-sî bô-lâng thang góa péng
+      POJ: Hiān-sî bô-lâng thang óa-phēng
       original: 現時無人通我拼
-      modify01: 現時無人通我反
+      modify01: 現時無人通倚並
+      note:
+      - term: "óa-phēng"
+        meaning: "倚靠"
     4:
       POJ: Thàn-chia̍h góa tio̍h goān siu-sêng
       original: 趁食我着愿收成
